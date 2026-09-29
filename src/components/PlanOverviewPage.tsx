@@ -1,0 +1,174 @@
+import React from 'react';
+import { SRBItem, AmbitoItem, LayerVisibility, KPIStats } from '../types';
+import { MapView } from './MapView';
+import { KpiCards } from './KpiCards';
+import { LegendPanel } from './LegendPanel';
+import { APP_CONFIG } from '../config';
+
+interface PlanOverviewPageProps {
+  items: SRBItem[];
+  filteredItems: SRBItem[];
+  selectedItem: SRBItem | null;
+  onSelectItem: (item: SRBItem | null) => void;
+  layers: LayerVisibility;
+  onToggleLayer: (key: keyof LayerVisibility) => void;
+  ambitiGeo: GeoJSON.FeatureCollection | null;
+  confineGeo: GeoJSON.FeatureCollection | null;
+  bufferGeo: GeoJSON.FeatureCollection | null;
+  ambitiList: AmbitoItem[];
+  kpis: KPIStats;
+  activeAmbito: string;
+  onSelectAmbito: (amb: string) => void;
+  onNavigateToAnalysis: () => void;
+}
+
+export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
+  items,
+  filteredItems,
+  selectedItem,
+  onSelectItem,
+  layers,
+  onToggleLayer,
+  ambitiGeo,
+  confineGeo,
+  bufferGeo,
+  ambitiList,
+  kpis,
+  activeAmbito,
+  onSelectAmbito,
+  onNavigateToAnalysis
+}) => {
+  return (
+    <div className="flex-1 flex flex-col lg:flex-row h-full w-full overflow-hidden relative">
+      {/* 70% MAPPA (WebGIS Full-Featured) */}
+      <div className="w-full lg:w-[70%] h-[55%] lg:h-full relative overflow-hidden order-1 lg:order-1">
+        <MapView
+          items={items}
+          filteredItems={filteredItems}
+          selectedItem={selectedItem}
+          onSelectItem={onSelectItem}
+          layers={layers}
+          onToggleLayer={onToggleLayer}
+          ambitiGeo={ambitiGeo}
+          confineGeo={confineGeo}
+          bufferGeo={bufferGeo}
+          activeAmbito={activeAmbito}
+          stats={kpis}
+          className="w-full h-full"
+        />
+
+        {/* Floating Quick Ambito Bar across top of map */}
+        <div className="absolute top-3 left-3 right-3 sm:left-4 sm:right-auto z-20 pointer-events-none">
+          <div className="pointer-events-auto flex items-center gap-1 p-1 bg-white/95 backdrop-blur-md rounded-full shadow-card border border-ink/8 overflow-x-auto scrollbar-none max-w-full">
+            <span className="text-[10px] font-black uppercase text-ink-muted px-2 hidden sm:inline">
+              Ambito:
+            </span>
+            {APP_CONFIG.ambitiList.map(amb => {
+              const isSelected = activeAmbito === amb;
+              return (
+                <button
+                  key={amb}
+                  onClick={() => onSelectAmbito(amb)}
+                  className={`px-2 py-0.5 rounded-full text-[10.5px] font-bold whitespace-nowrap transition-all ${
+                    isSelected
+                      ? 'bg-teal text-white shadow-xs'
+                      : 'text-ink hover:bg-surface-hover'
+                  }`}
+                >
+                  {amb}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+
+      {/* 30% PANNELLO INFORMATIVO (Tavola di Piano Digitale) */}
+      <div className="w-full lg:w-[30%] h-[45%] lg:h-full overflow-y-auto custom-scrollbar p-3.5 md:p-4 bg-surface-subtle border-t lg:border-t-0 lg:border-l border-ink/8 flex flex-col gap-3.5 order-2 lg:order-2 shrink-0">
+        
+        {/* Tavola di Piano: Titolo & Sottotitolo Istituzionale */}
+        <div className="p-3.5 rounded-2xl bg-white border border-ink/8 shadow-card">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-1.5 text-teal font-extrabold text-[11px] uppercase tracking-wider">
+              <i className="ph-bold ph-buildings text-sm"></i>
+              <span>Tavola di Piano Ufficiale</span>
+            </div>
+            <span className="px-2 py-0.5 rounded-full text-[9px] font-black uppercase bg-teal-surface text-teal border border-teal/20">
+              ANNO {APP_CONFIG.year}
+            </span>
+          </div>
+
+          <h1 className="mt-1.5 text-lg md:text-xl font-black text-ink tracking-tight leading-tight">
+            REGGIO EMILIA
+          </h1>
+          <h2 className="text-xs md:text-sm font-extrabold text-teal uppercase tracking-tight">
+            PROGRAMMA STAZIONI RADIO BASE
+          </h2>
+          <p className="text-[11px] text-ink-muted mt-1 leading-snug font-medium">
+            Quadro territoriale delle aree di ricerca per la telefonia mobile e dei siti puntuali oggetto di istanza.
+          </p>
+        </div>
+
+        {/* KPI Sintetici Control Room */}
+        <KpiCards stats={kpis} />
+
+        {/* Elemento Selezionato Preview (se attivo) */}
+        {selectedItem && (
+          <div className="p-3 rounded-2xl bg-white border-2 border-teal shadow-card animate-fadeIn">
+            <div className="flex items-center justify-between mb-1.5">
+              <span className="text-[10px] font-black uppercase text-teal tracking-wider">
+                Elemento Selezionato
+              </span>
+              <button
+                onClick={() => onSelectItem(null)}
+                className="text-ink-muted hover:text-ink text-xs p-1"
+                title="Chiudi selezione"
+              >
+                <i className="ph-bold ph-x"></i>
+              </button>
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-base font-black text-ink">{selectedItem.id_pubblico}</span>
+              <span className={`px-2 py-0.5 rounded-full text-[9.5px] font-extrabold ${
+                selectedItem.persistenza === 'nuova_area'
+                  ? 'bg-pink-100 text-srb-fuchsia'
+                  : selectedItem.tipo === 'sito_puntuale'
+                  ? 'bg-sky-100 text-sky-700'
+                  : 'bg-slate-100 text-slate-700'
+              }`}>
+                {selectedItem.persistenza === 'nuova_area' ? 'Nuova 2026' : selectedItem.tipo === 'sito_puntuale' ? 'Sito Puntuale' : 'Già presente 2025'}
+              </span>
+            </div>
+            <p className="text-xs font-semibold text-ink mt-1">
+              {selectedItem.localita}
+            </p>
+            <div className="mt-2 text-[10.5px] text-ink-muted space-y-0.5">
+              <div><strong>Ambito:</strong> {selectedItem.ambito}</div>
+              <div><strong>Geometria:</strong> {selectedItem.raggio_m ? `Area di ricerca (R = ${selectedItem.raggio_m} m)` : 'Punto oggetto di istanza'}</div>
+              <div><strong>Precisione:</strong> {selectedItem.precisione}</div>
+            </div>
+          </div>
+        )}
+
+        {/* Legenda & Layer Control */}
+        <LegendPanel layers={layers} onToggleLayer={onToggleLayer} stats={kpis} />
+
+        {/* Call to Action: Vai ad Analisi Territoriale */}
+        <div className="p-3 rounded-2xl bg-gradient-to-br from-teal-soft to-white border border-teal/20 shadow-xs flex items-center justify-between">
+          <div>
+            <div className="text-xs font-black text-ink">Vuoi analizzare i dati in dettaglio?</div>
+            <div className="text-[10px] text-ink-muted">Usa filtri avanzati, ricerca testuale e tabella.</div>
+          </div>
+          <button
+            onClick={onNavigateToAnalysis}
+            className="px-3 py-1.5 rounded-xl bg-teal hover:bg-teal-dark text-white text-xs font-bold transition-all shadow-xs flex items-center gap-1 shrink-0"
+          >
+            <span>Analisi</span>
+            <i className="ph-bold ph-arrow-right text-xs"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  );
+};
