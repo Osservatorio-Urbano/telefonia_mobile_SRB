@@ -28,3 +28,10 @@ Thumbs.db
 # Temporary extraction files
 extracted_maps/
 detected_markers/
+
+# Dati riservati dei gestori e script di bonifica locali (MAI committare)
+input_gestori/
+bonificati_2027/
+scripts/
+*.xlsx
+*.xls

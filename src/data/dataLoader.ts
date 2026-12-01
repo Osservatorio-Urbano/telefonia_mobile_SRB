@@ -1,30 +1,29 @@
 import * as turf from '@turf/turf';
-import { SRBItem, AmbitoItem, KPIStats } from '../types';
+import { SRBItem, ImpiantoEsistenteItem, AmbitoItem, KPIStats, ProgramYear } from '../types';
 
-export interface LoadedData {
+export interface LoadedYearData {
+  year: ProgramYear;
   items: SRBItem[];
+  impiantiEsistenti: ImpiantoEsistenteItem[];
   areeRicercaGeo: GeoJSON.FeatureCollection;
   sitiPuntualiGeo: GeoJSON.FeatureCollection;
   bufferGeo: GeoJSON.FeatureCollection;
-  ambitiGeo: GeoJSON.FeatureCollection;
-  confineGeo: GeoJSON.FeatureCollection;
-  ambitiList: AmbitoItem[];
   kpis: KPIStats;
 }
 
-export async function loadSRBData(): Promise<LoadedData> {
-  const [areeRes, sitiRes, ambitiRes, confineRes] = await Promise.all([
-    fetch('./data/aree_ricerca_2026.geojson'),
-    fetch('./data/siti_puntuali_2026.geojson'),
-    fetch('./data/ambiti.geojson'),
-    fetch('./data/confine_comune.geojson')
-  ]);
+export interface LoadedData {
+  byYear: Record<ProgramYear, LoadedYearData>;
+  ambitiGeo: GeoJSON.FeatureCollection;
+  confineGeo: GeoJSON.FeatureCollection;
+  ambitiList: AmbitoItem[];
+}
 
-  const areeRicercaGeo = (await areeRes.json()) as GeoJSON.FeatureCollection;
-  const sitiPuntualiGeo = (await sitiRes.json()) as GeoJSON.FeatureCollection;
-  const ambitiGeo = (await ambitiRes.json()) as GeoJSON.FeatureCollection;
-  const confineGeo = (await confineRes.json()) as GeoJSON.FeatureCollection;
-
+function buildYearData(
+  year: ProgramYear,
+  areeRicercaGeo: GeoJSON.FeatureCollection,
+  sitiPuntualiGeo: GeoJSON.FeatureCollection,
+  impiantiEsistentiGeo: GeoJSON.FeatureCollection | null
+): LoadedYearData {
   // Calcolo Geografico Buffer 150m con Turf.js
   // REGOLA FONDAMENTALE: Raggio = 150 metri, Diametro = 300 metri
   const bufferFeatures: GeoJSON.Feature[] = [];
@@ -48,7 +47,6 @@ export async function loadSRBData(): Promise<LoadedData> {
   }
   const bufferGeo = turf.featureCollection(bufferFeatures);
 
-  // Mappatura Items unificata per la visualizzazione e la tabella
   const items: SRBItem[] = [];
 
   for (const feat of areeRicercaGeo.features) {
@@ -92,7 +90,93 @@ export async function loadSRBData(): Promise<LoadedData> {
     });
   }
 
-  // Lista Ambiti
+  const impiantiEsistenti: ImpiantoEsistenteItem[] = [];
+  if (impiantiEsistentiGeo) {
+    for (const feat of impiantiEsistentiGeo.features) {
+      const p = feat.properties as any;
+      const coords = (feat.geometry as GeoJSON.Point).coordinates as [number, number];
+      impiantiEsistenti.push({
+        id_pubblico: p.id_pubblico,
+        anno: p.anno,
+        anno_realizzazione: p.anno_realizzazione ?? null,
+        ambito: p.ambito,
+        stato_impianto: p.stato_impianto,
+        tecnologia: p.tecnologia,
+        localita: p.localita,
+        fonte: p.fonte,
+        precisione: p.precisione,
+        coordinates: coords
+      });
+    }
+  }
+
+  const totaleAree = items.filter(i => i.tipo === 'area_ricerca').length;
+  const nuoveAree = items.filter(i => i.persistenza === 'nuova_area').length;
+  const giaPresenti = items.filter(i => i.persistenza === 'gia_presente').length;
+  const sitiPuntuali = items.filter(i => i.tipo === 'sito_puntuale').length;
+  const ambitiSet = new Set(items.map(i => i.ambito));
+
+  const kpis: KPIStats = {
+    totaleAree,
+    nuoveAree,
+    giaPresenti,
+    sitiPuntuali,
+    impiantiEsistenti: impiantiEsistenti.length,
+    ambitiInteressati: ambitiSet.size,
+    nuovoImpiantoCount: items.filter(i => i.tipo_intervento === 'nuovo_impianto').length,
+    potenziamentoCount: items.filter(i => i.tipo_intervento === 'potenziamento').length,
+    coSitingCount: items.filter(i => i.tipo_intervento === 'co_siting').length,
+    delocalizzazioneCount: items.filter(i => i.tipo_intervento === 'delocalizzazione').length
+  };
+
+  return {
+    year,
+    items,
+    impiantiEsistenti,
+    areeRicercaGeo,
+    sitiPuntualiGeo,
+    bufferGeo,
+    kpis
+  };
+}
+
+export async function loadSRBData(): Promise<LoadedData> {
+  const [
+    aree26Res,
+    siti26Res,
+    aree27Res,
+    siti27Res,
+    esistenti27Res,
+    ambitiRes,
+    confineRes
+  ] = await Promise.all([
+    fetch('./data/aree_ricerca_2026.geojson'),
+    fetch('./data/siti_puntuali_2026.geojson'),
+    fetch('./data/aree_ricerca_2027_bozza.geojson'),
+    fetch('./data/siti_puntuali_2027_bozza.geojson'),
+    fetch('./data/impianti_esistenti_2027_bozza.geojson'),
+    fetch('./data/ambiti.geojson'),
+    fetch('./data/confine_comune.geojson')
+  ]);
+
+  const [
+    aree26Geo,
+    siti26Geo,
+    aree27Geo,
+    siti27Geo,
+    esistenti27Geo,
+    ambitiGeo,
+    confineGeo
+  ] = await Promise.all([
+    aree26Res.json() as Promise<GeoJSON.FeatureCollection>,
+    siti26Res.json() as Promise<GeoJSON.FeatureCollection>,
+    aree27Res.json() as Promise<GeoJSON.FeatureCollection>,
+    siti27Res.json() as Promise<GeoJSON.FeatureCollection>,
+    esistenti27Res.json() as Promise<GeoJSON.FeatureCollection>,
+    ambitiRes.json() as Promise<GeoJSON.FeatureCollection>,
+    confineRes.json() as Promise<GeoJSON.FeatureCollection>
+  ]);
+
   const ambitiList: AmbitoItem[] = ambitiGeo.features.map((f: any) => ({
     id: f.properties.id,
     codice: f.properties.codice,
@@ -103,40 +187,13 @@ export async function loadSRBData(): Promise<LoadedData> {
     quartieri: f.properties.quartieri || []
   }));
 
-  // KPI sintetici ufficiali (Calcolati rigorosamente su dati reali)
-  const totaleAree = items.filter(i => i.tipo === 'area_ricerca').length;
-  const nuoveAree = items.filter(i => i.persistenza === 'nuova_area').length;
-  const giaPresenti = items.filter(i => i.persistenza === 'gia_presente').length;
-  const sitiPuntuali = items.filter(i => i.tipo === 'sito_puntuale').length;
-  
-  const ambitiSet = new Set(items.map(i => i.ambito));
-  const ambitiInteressati = ambitiSet.size;
-
-  const nuovoImpiantoCount = items.filter(i => i.tipo_intervento === 'nuovo_impianto').length;
-  const potenziamentoCount = items.filter(i => i.tipo_intervento === 'potenziamento').length;
-  const coSitingCount = items.filter(i => i.tipo_intervento === 'co_siting').length;
-  const delocalizzazioneCount = items.filter(i => i.tipo_intervento === 'delocalizzazione').length;
-
-  const kpis: KPIStats = {
-    totaleAree,
-    nuoveAree,
-    giaPresenti,
-    sitiPuntuali,
-    ambitiInteressati,
-    nuovoImpiantoCount,
-    potenziamentoCount,
-    coSitingCount,
-    delocalizzazioneCount
-  };
-
   return {
-    items,
-    areeRicercaGeo,
-    sitiPuntualiGeo,
-    bufferGeo,
+    byYear: {
+      2026: buildYearData(2026, aree26Geo, siti26Geo, null),
+      2027: buildYearData(2027, aree27Geo, siti27Geo, esistenti27Geo)
+    },
     ambitiGeo,
     confineGeo,
-    ambitiList,
-    kpis
+    ambitiList
   };
 }

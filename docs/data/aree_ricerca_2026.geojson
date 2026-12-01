@@ -1,0 +1,2333 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5752,
+          44.7397
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N01",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Roncocesi - Asse Autostrada A1 / Via Carlo Marx",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5408,
+          44.6853
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N02",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Codemondo - SP28 Via Teggi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5824,
+          44.6632
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N03",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Rivalta - Via San Rigo / SS63 del Valico del Cerreto",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6245,
+          44.6855
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N04",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Buon Pastore - Viale Umberto I / Parco del Crostolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.669,
+          44.6468
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N05",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Gavasseto - La Giarola / SP66 Via Comparoni",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6622,
+          44.7409
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N06",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Pratofontana - Stazione Ferroviaria / Via Spagni",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6485,
+          44.7335
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N07",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Mancasale Est - Via Gramsci / Ristorante Pizzeria",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6865,
+          44.73
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-N08",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Massenzatico Sud - Via Wolfgang Amadeus Mozart",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Nuova area di ricerca introdotta nel Programma 2026",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5185,
+          44.7212
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-001",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gaida Centro - Via Emilia Ovest (SS9) / Via Casel di Ferro",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5312,
+          44.7174
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-002",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Cadè Ovest - Via Emilia Ovest (SS9) / Via Nuova",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.542,
+          44.7145
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-003",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Cadè Est - Via Emilia Ovest / Via Reggiolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5658,
+          44.7078
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-004",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Cella Centro - Via Cella all'Oldo / Parrocchia di Cella",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5815,
+          44.735
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-005",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Roncocesi - Asse Autostradale A1 / Via San Pier Damiani",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5985,
+          44.7095
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-006",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Cavazzoli - Via Giovanni Rinaldi / Via Cavazzoli",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.589,
+          44.716
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-007",
+        "anno": 2026,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Cavazzoli Nord - Asse Tangenziale / Via Bassetta",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5875,
+          44.7075
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-008",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Pieve Modolena - Via Fratelli Cervi / Via Martiri di Tien An Men",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.582,
+          44.698
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-009",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Pieve Modolena Sud - Via Chopin / Quartiere Bell'Albero Premuda",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6015,
+          44.702
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-010",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Carrozzone - Via Fratelli Cervi / Viale Regina Pacis",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.599,
+          44.6955
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-011",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Carrozzone Sud - Via Pietro Mascagni / Parco Nilde Iotti",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6045,
+          44.6925
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-012",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Orologio - Via Guernica / Via Orologio",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.611,
+          44.691
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-013",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Regina Pacis - Via Galliano / Via Gorizia",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.588,
+          44.685
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-014",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Roncina - Via Alessandro Volta / Asse Frazione",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.612,
+          44.6865
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-015",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Zenone Ovest - Via Zanichelli / Parco",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6185,
+          44.696
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-016",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Santo Stefano Fuori le Mura - Viale Timavo / Via Magenta",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.595,
+          44.713
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-017",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Pieve Modolena Nord - Zona Industriale Villaggio Crostolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.548,
+          44.681
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-018",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Codemondo - SP28 Via del Quaresimo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.535,
+          44.659
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-019",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Bartolomeo - Via Dante Freddi / Centro",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.552,
+          44.654
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-020",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Bartolomeo Est - Via Tirabassi / Ghiarda",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5665,
+          44.652
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-021",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Ghiarda - Via Ghiarda / Scuole Elementari",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.573,
+          44.661
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-022",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Rigo - Via San Rigo / Via Ruozzi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.592,
+          44.675
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-023",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Coviolo - Via Fratelli Rosselli / Cimitero Nuovo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.584,
+          44.671
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-024",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Coviolo Sud - Parco Villa Levi / Università",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.591,
+          44.6595
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-025",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Rivalta Centro - Piazza Martiri della Bettola / Palazzo Ducale",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.585,
+          44.649
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-026",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Rivalta Sud - SS63 del Cerreto / Trattoria Ca' Longa",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.606,
+          44.663
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-027",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Canali Ovest - Viale Piero Fornaciari / Polo Tecnico",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6135,
+          44.656
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-028",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Canali Centro - Via Tassoni / Via San Marco",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.624,
+          44.648
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-029",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Canali Est - Via Casello Veneri / Asse Collinare",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.638,
+          44.641
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-030",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Fogliano - Via Fogliano / Centro Frazione",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.622,
+          44.6915
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-031",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Buon Pastore - Via Cecati / Cimitero Monumentale",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6235,
+          44.688
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-032",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Buon Pastore Sud - Viale Umberto I / Via Beretti",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.628,
+          44.6865
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-033",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Crocetta - Viale Montegrappa / Piazzale Fiume",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.616,
+          44.6815
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-034",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Migliolungo - Via della Canalina / Parco Crostolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.613,
+          44.675
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-035",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Belvedere - Via Vittorio Alfieri / Via Canalina",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.602,
+          44.669
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-036",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Baragalla - Via Guittone d'Arezzo / Polo Ipercoop",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.609,
+          44.666
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-037",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Baragalla Est - Via Inghilterra / Asse Tangenziale SS722",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.625,
+          44.677
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-038",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Pellegrino - Viale Umberto I / Ponte di San Pellegrino",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6285,
+          44.672
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-039",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Pellegrino Sud - Via Ernesto Che Guevara / Parco Baldoni",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.638,
+          44.682
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-040",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Rosta Nuova - Parco Noce Nero / Via Petrarca",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.635,
+          44.6765
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-041",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Pappagnocca - Via Martiri di Cervarolo / Viale Risorgimento",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6435,
+          44.671
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-042",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Buco del Signore - Via Daniele da Torricella / Parco Acque Chiare",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.635,
+          44.661
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-043",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Bazzarola Alta - Tangenziale Sud SS722 / Casa Circondariale",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.645,
+          44.653
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-044",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Due Maestà - Via Monti / SP467R",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6375,
+          44.6935
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-045",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Mirabello - Stadio Mirabello / Viale Piave",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.645,
+          44.692
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-046",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Ospizio Nord - Via Emilia Ospizio / Polo Artigianale",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.642,
+          44.687
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-047",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Ospizio Sud - Via Papa Giovanni XXIII / Piscina Comunale",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6465,
+          44.68
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-048",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Villaggio Stranieri - Via Olinto Pincelli / Parco dell'Acqua",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.655,
+          44.686
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-049",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Lazzaro - Padiglione Livi / Campus Universitario San Lazzaro",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.659,
+          44.689
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-050",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Lazzaro Est - Parco Campo di Marte / Asse Ferroviario",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.669,
+          44.6815
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-051",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Maurizio - Via Emilia Est (SS9) / Parco del Mauriziano",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.662,
+          44.675
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-052",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Maurizio Ovest - Via Gattalupa / Cavo Ariolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.672,
+          44.692
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-053",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Villa Curta - Asse Tangenziale Nord / SP722",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.655,
+          44.668
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-054",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Zona Industriale Bazzarola - Via Ruini / Via Gattalupa",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.678,
+          44.661
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-055",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Roncadella - Via Madonna Caraffa / Via Manzotti",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.696,
+          44.671
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-056",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Masone - Via Emilia Est (SS9) / Asse Centrale Frazione",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.702,
+          44.656
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-057",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Marmirolo - Via Umberto Cantù / Centro",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.722,
+          44.661
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-058",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Bagno - Via Emilia Est (SS9) / Chiesa di San Michele",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.726,
+          44.651
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-059",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Bagno Sud - SP52 Via Bagno / Case Manzotti",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.738,
+          44.636
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-060",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Corticella - SP52 / Zimella",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.718,
+          44.685
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-061",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Castellazzo - Via Tresinaro / Frazione Nord",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.686,
+          44.644
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-062",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Sabbione - Piazza di Sabbione / SP66",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.672,
+          44.653
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-063",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gavasseto Nord - Via Gattalupa / Frazione",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.612,
+          44.758
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-064",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Botteghino di Sesso - Via Sesso / Castello di Vialato",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.618,
+          44.738
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-065",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Sesso Centro - Via Enrico Fermi / SP63",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.627,
+          44.733
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-066",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Sesso Est - Asse Autostrada A1 / Case Canasta",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.689,
+          44.736
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-067",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Massenzatico Centro - Via Beethoven / Centro Frazione",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.702,
+          44.745
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-068",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Massenzatico Nord - Case Codeluppi / Asse Rurale",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.669,
+          44.743
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-069",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Pratofontana - Castello di Pratofontana / Via Spagni",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.674,
+          44.708
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-070",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gavassa Ovest - Via Lenin / Asse Centrale",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.686,
+          44.705
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-071",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gavassa Est - Via Alexander Fleming / Frazione",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.658,
+          44.717
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-072",
+        "anno": 2026,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Chionso - Asse Autostrada A1 / Via Morandi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.638,
+          44.735
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-073",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Mancasale Parco Industriale - Via Nanetti / Via Lama",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634,
+          44.726
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-074",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Mancasale Sud - Via dei Trattati di Roma / Casello A1 Reggio Emilia",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.644,
+          44.721
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-075",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Prospero Strinati - Via Gramsci / Centro Commerciale I Petali",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.624,
+          44.704
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-076",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gardenia - Viale Isonzo / Viale Regina Elena (SS9)",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.627,
+          44.708
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-077",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Tondo - Via Cisalpina / Asse Ovest Parco",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636,
+          44.707
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-078",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Santa Croce Ovest - Via Adua / Ex Area Reggiane",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.648,
+          44.711
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-079",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Santa Croce Est - Via dell'Aeronautica / Arena Campovolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.641,
+          44.706
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-080",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Polo Giudiziario - Tribunale di Reggio Emilia / Via Paterlini",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.643,
+          44.701
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-081",
+        "anno": 2026,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Parco Innovazione Reggiane - Piazzale Europa / Tecnopolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.63,
+          44.7015
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-082",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Parco del Popolo - Viale Isonzo / Viale Allegri / Teatri",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6342,
+          44.698
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-083",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Pietro Centro - Via Dante Alighieri / Piazza Scapinelli",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636,
+          44.6965
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-084",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Pietro Est - Via Emilia San Pietro / Via Guidelli",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6292,
+          44.6978
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-085",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Duomo - Piazza Prampolini / Piazza San Giovanni / Via Malta",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6275,
+          44.6945
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-086",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Parco Alcide Cervi - Via Gazzata / Porta Castello",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.631,
+          44.6955
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-087",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Piazza Fontanesi - Piazza Antonio Fontanesi / Via Toschi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6335,
+          44.7025
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-088",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Porta Santa Croce - Viale Roma / Via Bellaria",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6268,
+          44.697
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-089",
+        "anno": 2026,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Ghiara - Corso Garibaldi / Basilica della Ghiara",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "note": "Area di ricerca già presente nel Programma annuale precedente (2025)",
+        "tipo_intervento": "potenziamento"
+      }
+    }
+  ]
+}

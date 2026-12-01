@@ -1,0 +1,989 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.608928,
+          44.708856
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-N01",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Terrachini",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Nuova proposta introdotta nel Programma 2027 (bozza preliminare: 2 gestori acquisiti) · Intervento di delocalizzazione di impianto esistente",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.617881,
+          44.697785
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-N02",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Via Volturno",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Nuova proposta introdotta nel Programma 2027 (bozza preliminare: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.572063,
+          44.662171
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-N03",
+        "anno": 2027,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Rivalta Ovest",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Nuova proposta introdotta nel Programma 2027 (bozza preliminare: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.66572,
+          44.686337
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-N04",
+        "anno": 2027,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "San Lazzaro",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Nuova proposta introdotta nel Programma 2027 (bozza preliminare: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.698144,
+          44.737932
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-N05",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "nuova_area",
+        "stato": "area_di_ricerca",
+        "localita": "Massenzatico",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Nuova proposta introdotta nel Programma 2027 (bozza preliminare: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.605919,
+          44.724281
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-001",
+        "anno": 2027,
+        "ambito": "A",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Cavazzoli",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.612708,
+          44.707494
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-002",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Ginzburg",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti) · Intervento di delocalizzazione di impianto esistente",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.60885,
+          44.702892
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-003",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Santo Stefano 2",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.615194,
+          44.700144
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-004",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Stadio Zandonai",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.620567,
+          44.697008
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-005",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Levi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.619025,
+          44.694842
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-006",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Volturno",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti) · Intervento di delocalizzazione di impianto esistente",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.593994,
+          44.693269
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-007",
+        "anno": 2027,
+        "ambito": "B",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Villaggio Foscato",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.566958,
+          44.693814
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-008",
+        "anno": 2027,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Codemondo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.611508,
+          44.663917
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-009",
+        "anno": 2027,
+        "ambito": "C",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Canali",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.632458,
+          44.702672
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-010",
+        "anno": 2027,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Hotel Mercure",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.635786,
+          44.698169
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-011",
+        "anno": 2027,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Piazza San Domenico",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634833,
+          44.695168
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-012",
+        "anno": 2027,
+        "ambito": "CENTRO STORICO",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Pietro - Via Toschi, 27",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti) · Intervento di delocalizzazione di impianto esistente",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.625414,
+          44.694428
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-013",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Parco Cervi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.615778,
+          44.692078
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-014",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Francia",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.626647,
+          44.691006
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-015",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Pariati",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.629847,
+          44.690589
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-016",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Buon Pastore",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.626853,
+          44.686892
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-017",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Viale Umberto 2",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.640239,
+          44.686683
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-018",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Ceravolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.621311,
+          44.683203
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-019",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "San Pellegrino 2",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.620233,
+          44.676594
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-020",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Petrarca",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.598364,
+          44.672358
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-021",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gagarin",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti) · Intervento di delocalizzazione di impianto esistente",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.652289,
+          44.665278
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-022",
+        "anno": 2027,
+        "ambito": "D",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Bazzarola Alta",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.645458,
+          44.676236
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-023",
+        "anno": 2027,
+        "ambito": "E",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Cugini",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.709028,
+          44.662222
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-024",
+        "anno": 2027,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Marmirolo",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.674278,
+          44.647167
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-025",
+        "anno": 2027,
+        "ambito": "F",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gavasseto",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.640889,
+          44.760878
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-026",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Botteghino",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.624628,
+          44.7458
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-027",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Catellani",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.621992,
+          44.739586
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-028",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Via Ugo Bassi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.66885,
+          44.734528
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-029",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Prato Fontana",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.652242,
+          44.728736
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-030",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Mancasale Gramsci",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.618,
+          44.722305
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-031",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Due Torri - Via dei Gonzaga, 46 c/o Torre Piezometrica",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti) · Intervento di delocalizzazione di impianto esistente",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.684336,
+          44.711678
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-032",
+        "anno": 2027,
+        "ambito": "G",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Gavassa",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634167,
+          44.729831
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-033",
+        "anno": 2027,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Max Mara",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.620342,
+          44.723717
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-034",
+        "anno": 2027,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Palazzetto",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti) · Intervento di delocalizzazione di impianto esistente",
+        "tipo_intervento": "delocalizzazione"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.621233,
+          44.705181
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-035",
+        "anno": 2027,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Filzi",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.644472,
+          44.698758
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-036",
+        "anno": 2027,
+        "ambito": "H",
+        "tipo": "area_ricerca",
+        "persistenza": "gia_presente",
+        "stato": "area_di_ricerca",
+        "localita": "Reggiane 2",
+        "raggio_m": 150,
+        "fonte": "Programma Annuale SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)",
+        "note": "Proposta confermata dal piano precedente (bozza preliminare 2027: 2 gestori acquisiti)",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    }
+  ]
+}

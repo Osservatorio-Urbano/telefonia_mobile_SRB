@@ -1,0 +1,2966 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.548614,
+          44.751847
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E001",
+        "anno": 2027,
+        "anno_realizzazione": 2017,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Tav La Razza Roncocesi - Casaloffia",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.518806,
+          44.743639
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E002",
+        "anno": 2027,
+        "anno_realizzazione": 2014,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Cade' Nord - Via Don Pattacini, S.N.C",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.501422,
+          44.742361
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E003",
+        "anno": 2027,
+        "anno_realizzazione": 2027,
+        "ambito": "A",
+        "stato_impianto": "In corso di realizzazione",
+        "tecnologia": "4G+5G",
+        "localita": "via Newton snc - fraz Gaida",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.513889,
+          44.74025
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E004",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Cade' - Via Andrea Palladio c/o area cimitero",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.566967,
+          44.737781
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E005",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Roncocesi 2 - Via Villana",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.567166,
+          44.737751
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E006",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Dall'Aglio - Via Villana 10",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.585986,
+          44.733475
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E007",
+        "anno": 2027,
+        "anno_realizzazione": 2014,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Roncocesi - Via G. Rinaldi, 105",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.538501,
+          44.732918
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E008",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Cade' - Via G.B. Vico, 87",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.538511,
+          44.732908
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E009",
+        "anno": 2027,
+        "anno_realizzazione": 2001,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Cade' - Via G Battista Vico , 87",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.544706,
+          44.723878
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E010",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Cella - Bassetta",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.557222,
+          44.721001
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E011",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "ZI Marabu' - Via Guadiana c/o Z.I. Marabu'",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.612,
+          44.715473
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E012",
+        "anno": 2027,
+        "anno_realizzazione": 2019,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Carrozzone - Via Hyroshima 5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.612425,
+          44.714942
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E013",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "A",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Via Galilei - Via Hiroshima (c/o Agac), 5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.581983,
+          44.719736
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E014",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Zona Artigianale Pieve Modolena - Beniamino Disraeli",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.576047,
+          44.714708
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E015",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Buda - Via Romania",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.574889,
+          44.712086
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E016",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Pieve Modolena Ovest - Via Dorso n. 31 - località Pieve Modolena",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.594138,
+          44.711918
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E017",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Pieve Modolena - Via Fratelli Cervi 75",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.594144,
+          44.711914
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E018",
+        "anno": 2027,
+        "anno_realizzazione": 2000,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Santo Stefano (Telereggio) - Via Cervi (F.Lli), 75/5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.608236,
+          44.711489
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E019",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Terrachini - Hiroshima",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.600867,
+          44.708044
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E020",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Max Mara - Museo Maramotti Mc - Fratelli Cervi",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.612708,
+          44.707494
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E021",
+        "anno": 2027,
+        "anno_realizzazione": 2005,
+        "ambito": "B",
+        "stato_impianto": "Dismesso",
+        "tecnologia": "4G+5G",
+        "localita": "Via Ginzburg - Via Kennedy 5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.606361,
+          44.707111
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E022",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Fratelli Cervi angolo Via Chopin c/o Rotatoria Bainsizza",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.618334,
+          44.705723
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E023",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Emilia all'Angelo - Via Soglia, 1",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.614533,
+          44.704383
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E024",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "B",
+        "stato_impianto": "In corso di realizzazione",
+        "tecnologia": "4G",
+        "localita": "Via Ginzburg - Via Emilia all’Angelo",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5939,
+          44.703994
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E025",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Zambonini - Via Fratelli Bandiera",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.617889,
+          44.702835
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E026",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Viale Magenta - Via Emilia dell'Angelo 22",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.61239,
+          44.69714
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E027",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Enel V. Gorizia - Via Gorizia",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.609539,
+          44.696653
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E028",
+        "anno": 2027,
+        "anno_realizzazione": 1999,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Ovest - Via Gorizia, 44",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.598744,
+          44.695181
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E029",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Gorizia angolo Via Fano, SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.618975,
+          44.69475
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E030",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Volturno - Via Dante Zanichelli, 45",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5975,
+          44.693085
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E031",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "B",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Fano c\\o campi sportivi",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.604525,
+          44.691464
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E032",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Rosselli - Marco Praga",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.537889,
+          44.683613
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E033",
+        "anno": 2027,
+        "anno_realizzazione": 2019,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "San Bartolomeo - Via Nemo Sottili, 23",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.597194,
+          44.682835
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E034",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Coviolo - Via Fratelli Rosselli 51/53 - c/o Cimitero",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.596044,
+          44.680553
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E035",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Gastinelli - Fratelli Rosselli",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.544181,
+          44.677864
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E036",
+        "anno": 2027,
+        "anno_realizzazione": 2027,
+        "ambito": "C",
+        "stato_impianto": "In corso di realizzazione",
+        "tecnologia": "4G+5G",
+        "localita": "Via Tirabassi - Via A. Tirabassi SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.572389,
+          44.666167
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E037",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "C",
+        "stato_impianto": "In corso di realizzazione",
+        "tecnologia": "4G+5G",
+        "localita": "Ghiarda 2 - Via Giuseppe Sempreverdi SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.61064,
+          44.663559
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E038",
+        "anno": 2027,
+        "anno_realizzazione": 2019,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Canali - Via Serra, 82",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.537383,
+          44.660142
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E039",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "San Bartolomeo - Via V. Giovanardi, S.N.C",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.630822,
+          44.657242
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E040",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Canali Est - Eugenio Aron Rava' Ghiore",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.595722,
+          44.655697
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E041",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Rivalta - c/o acquedotto Via Bedeschi",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.595764,
+          44.655678
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E042",
+        "anno": 2027,
+        "anno_realizzazione": 2000,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Rivalta - Via Badeschi, SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.649019,
+          44.64925
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E043",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Fogliano - Via Piermarini",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.580325,
+          44.648258
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E044",
+        "anno": 2027,
+        "anno_realizzazione": 2027,
+        "ambito": "C",
+        "stato_impianto": "In corso di realizzazione",
+        "tecnologia": "4G+5G",
+        "localita": "Sud - Via Sant Isidoro c/o area agricola",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.658972,
+          44.642723
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E045",
+        "anno": 2027,
+        "anno_realizzazione": 2018,
+        "ambito": "C",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Fogliano-Bosco - Via Lodola, 5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.635936,
+          44.701094
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E046",
+        "anno": 2027,
+        "anno_realizzazione": 2018,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Roma, 53",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.627222,
+          44.700974
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E047",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "P.Zza Duca D' Aosta - Via Mazzini 6",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.627153,
+          44.700828
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E048",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Gardenia - Giuseppe Mazzini",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.624389,
+          44.700474
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E049",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Emila Santo Stefano - Via Emilia Santo Stefano, 48",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.629706,
+          44.698669
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E050",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Martiri - Via S. Giuseppe, 9",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.631111,
+          44.698223
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E051",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Roma - Piazza del Monte, 2 c/o Hotel Posta",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.633805,
+          44.697918
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E052",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Emilia San Pietro - Via Emilia S. Pietro, 12 (c/o sede comunale) - Emilia",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.631333,
+          44.696972
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E053",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "P.Zza Prampolini - Via Fornaciari",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.626778,
+          44.695446
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E054",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Corso Garibaldi - Via Panciroli 29",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634856,
+          44.695214
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E055",
+        "anno": 2027,
+        "anno_realizzazione": 2000,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Centro - Via Toschi, 27",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634833,
+          44.695168
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E056",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "CENTRO STORICO",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "San Pietro - Via Toschi, 27 c/o",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.635589,
+          44.691049
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E057",
+        "anno": 2027,
+        "anno_realizzazione": null,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e non realizzato",
+        "tecnologia": "5G",
+        "localita": "Viale Umberto I - Via Risorgimento 23",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.635569,
+          44.690958
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E058",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Cadorna - Risorgimento",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.620111,
+          44.690881
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E059",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "V.Le Umberto - Via Zanichelli-angolo Via Francia, SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.620056,
+          44.690861
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E060",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "P.Zza Cadorna - Via Dante Zanichelli _ Via Canalina",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634944,
+          44.686695
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E061",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Viale Risorgimento - Via Martiri di Cervarolo",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.613084,
+          44.686642
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E062",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Gandhi - Via Compagnoni 36",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.624001,
+          44.686584
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E063",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Bismantova - Via Montefiorino, 15",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.647489,
+          44.684347
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E064",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Ospizio - Lodovico Petit Bon",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.621305,
+          44.684029
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E065",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Magati - Via Caboto 3",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.64695,
+          44.684003
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E066",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Manenti - Via Petit Bon presso Stadio Baseball, SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.646778,
+          44.683781
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E067",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Maiella - Via Petit Bon C/o Stadio Baseball",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.616361,
+          44.681944
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E068",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "San Pellegrino - Rivoluzione D'Ottobre",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634461,
+          44.681008
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E069",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Rostanuova - Ernesto Che Guevara",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634417,
+          44.68092
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E070",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "San Pellegrino - Via Che Guevara 2",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.638333,
+          44.677444
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E071",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Buco del Signore - Via Gran Sasso D'Italia, snc",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.624028,
+          44.675777
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E072",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Crocetta - Via N. Tommaseo c/o Traliccio Terna",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.603167,
+          44.674667
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E073",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Baragalla - Via della Croce Verde, 1",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.611084,
+          44.673363
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E074",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Gozzano - Via Guido Gozzano",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6403,
+          44.671789
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E075",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Torricella - VIA VINCENZO MONTI , 11a/b",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.596478,
+          44.671419
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E076",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Gagarin - Via Primo Carnera, SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.645861,
+          44.668808
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E077",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "D",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Martiri di Cervarolo - Via Monti, Cabina Enel",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.641203,
+          44.694017
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E078",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Casali - Via Olimpia angolo Via Mateotti (c/o Stadio Mirabello), SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.641167,
+          44.694
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E079",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Viale dei Mille - Viale Olimpia c/o Stadio Comunale \"Mirabello\" - Emilia",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.654027,
+          44.693111
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E080",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Emilia all'Ospizio - Via Sardegna 5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.654014,
+          44.693092
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E081",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Guicciardi - Via Sardegna, 5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.648803,
+          44.691564
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E082",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Partigiano - Olimpia",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.655,
+          44.688583
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E083",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Rosta Nuova - Via Emilia Ospizio 89/1 – Emilia",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.646111,
+          44.687531
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E084",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Terrachini - Parcheggio impianti sportivi",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.652983,
+          44.685611
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E085",
+        "anno": 2027,
+        "anno_realizzazione": 1992,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Stadio - Via Caravaggio, 9",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.680584,
+          44.68375
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E086",
+        "anno": 2027,
+        "anno_realizzazione": 2024,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "V.Le Pasteur - Via Zannoni, snc",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.668392,
+          44.683039
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E087",
+        "anno": 2027,
+        "anno_realizzazione": 2016,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Edison - Via Monti Urali ( c/o Hydrocontrol ), 18",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.658553,
+          44.681858
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E088",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Alberto Einstein",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.658583,
+          44.681835
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E089",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Einstein",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.667444,
+          44.681658
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E090",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "San Maurizio - Monti Urali",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.689561,
+          44.677475
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E091",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Roncadella - Via Pasteur, 123",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.653953,
+          44.677278
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E092",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Bazzarola - Via Lambrakis, SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.653639,
+          44.674694
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E093",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "E",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Bazzarola - Via Lambrakis - Parcheggio comunale",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.713611,
+          44.674946
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E094",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "F",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Lugli, snc c/o Torre Piezometrica Località Masone",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.713617,
+          44.674936
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E095",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "F",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Masone - Dino Lugli",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.736503,
+          44.641067
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E096",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "F",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Corticella - Via Nello Lasagni SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.607397,
+          44.740614
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E097",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Sesso Nord - Ferdinando Galiani",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.655089,
+          44.739778
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E098",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Fiera Nord - Via Raffaello Sanzio , Scc",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6032,
+          44.737644
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E099",
+        "anno": 2027,
+        "anno_realizzazione": 1996,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Via Nove Martiri loc Sesso, S.N.C.",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.694644,
+          44.736803
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E100",
+        "anno": 2027,
+        "anno_realizzazione": 2027,
+        "ambito": "G",
+        "stato_impianto": "In corso di realizzazione",
+        "tecnologia": "4G+5G",
+        "localita": "Via Beethoven - Via Wanda Saltini SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.652944,
+          44.736221
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E101",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Mancasale - Via RAFFAELLO angolo Via BOTTICELLI",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.66375,
+          44.734458
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E102",
+        "anno": 2027,
+        "anno_realizzazione": 2012,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Coopservice Mc - Via Rochdale, 5",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.643478,
+          44.733511
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E103",
+        "anno": 2027,
+        "anno_realizzazione": 2001,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Fiera - Via Bernini, S.N.C.",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.615695,
+          44.733307
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E104",
+        "anno": 2027,
+        "anno_realizzazione": 2019,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Sesso - Via Nobel, 11",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.618317,
+          44.730447
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E105",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Sesso - Luciano Brevini",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.706436,
+          44.728981
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E106",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Massenzatico - Via S. Fontanesi, 7",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.618,
+          44.722305
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E107",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Due Torri - Via dei Gonzaga, 46 c/o Torre Piezometrica",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.617969,
+          44.722269
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E108",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Palazzetto - Via Gonzago c/o Acquedotto Agac, 46",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.643667,
+          44.721042
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E109",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Casello A1 - Rodolfo Morandi",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.692908,
+          44.717081
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E110",
+        "anno": 2027,
+        "anno_realizzazione": 2001,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "La Villa A1 - Via Beethoven Localita' Gavassa, 4/1",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.694777,
+          44.71653
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E111",
+        "anno": 2027,
+        "anno_realizzazione": 2018,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Case Nuove - Via Beethoven",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.649972,
+          44.716446
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E112",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Stadio Giglio - Piazzale Angelo Battelli, presso parcheggio dello stadio",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.651736,
+          44.716292
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E113",
+        "anno": 2027,
+        "anno_realizzazione": 2023,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Giglio - Angelo Battelli",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.648756,
+          44.714308
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E114",
+        "anno": 2027,
+        "anno_realizzazione": 1996,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Nord/Est (Mirabello) - Via Petrella (Stadio Giglio), SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.668481,
+          44.705314
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E115",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Aeroporto - Vertoiba",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.715728,
+          44.699169
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E116",
+        "anno": 2027,
+        "anno_realizzazione": 1997,
+        "ambito": "G",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Prato - Via Azzarri degli, SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636945,
+          44.733112
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E117",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Max Mara HQ - Via Maramotti Fontanesi",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.628362,
+          44.727554
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E118",
+        "anno": 2027,
+        "anno_realizzazione": 2019,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "San Prospero - Via Verri P. E A. c/o Casello A1",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.639889,
+          44.718113
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E119",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Enel Via Morandi - Via Vanini",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.637878,
+          44.716803
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E120",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Ariosto - Giulio Cesare Vanini",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.637389,
+          44.713528
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E121",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Gardenia - Via Allende, presso parcheggio Ipercoop",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.62725,
+          44.712555
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E122",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Via Cisalpina - Via Manfredi,59 c/o Unicarni",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.621406,
+          44.712056
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E123",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Via Galliano - Via Mugnone , SNC",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.634639,
+          44.7106
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E124",
+        "anno": 2027,
+        "anno_realizzazione": 1992,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Mancasale - Via Cisalpina, 24/A",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636875,
+          44.709561
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E125",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G+5G",
+        "localita": "Bernardino Zacchetti",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.653889,
+          44.707279
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E126",
+        "anno": 2027,
+        "anno_realizzazione": 2019,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Via Adua - Via Del Chionso, 32",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.653822,
+          44.707267
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E127",
+        "anno": 2027,
+        "anno_realizzazione": 2020,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Due Madonne - Del Chionso",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.627584,
+          44.707195
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E128",
+        "anno": 2027,
+        "anno_realizzazione": 2019,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Manfredi - Via Cisalpina, 9 c/o",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.627581,
+          44.707158
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E129",
+        "anno": 2027,
+        "anno_realizzazione": 2013,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Ampere - Via Cisalpina , 9",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.646136,
+          44.704386
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E130",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "H",
+        "stato_impianto": "In corso di realizzazione",
+        "tecnologia": "4G+5G",
+        "localita": "Via Adua - Via Bligny N. 56",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.645083,
+          44.703945
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E131",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Adua - Via Flavio Gioia 24",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6612,
+          44.703558
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E132",
+        "anno": 2027,
+        "anno_realizzazione": 1999,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Aeroporto - Via del Chionso, 34",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.661194,
+          44.703556
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E133",
+        "anno": 2027,
+        "anno_realizzazione": 2026,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Aeroporto - Via del Chionso c/o Parcheggio ACT",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636945,
+          44.703167
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E134",
+        "anno": 2027,
+        "anno_realizzazione": 2025,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Parco del Popolo - Viale Margherita, 1",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.620678,
+          44.702872
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E135",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Dalmazia - Rodolfo Magnani",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.644444,
+          44.69878
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E136",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "5G",
+        "localita": "Viale Margherita - Via Ramazzini (Zona Interscambio)",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.669772,
+          44.698711
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E137",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Campovolo 1 DAS - Via dell'Aeronautica",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.669772,
+          44.698711
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E138",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G",
+        "localita": "Campovolo 2 DAS - Via dell'Aeronautica",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.669772,
+          44.698711
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E139",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Campovolo 3 DAS - Via dell'Aeronautica",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.669772,
+          44.698711
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E140",
+        "anno": 2027,
+        "anno_realizzazione": 2022,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "4G",
+        "localita": "Campovolo 4 DAS - Via dell'Aeronautica",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.649403,
+          44.696944
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE27-E141",
+        "anno": 2027,
+        "anno_realizzazione": 2021,
+        "ambito": "H",
+        "stato_impianto": "Autorizzato e realizzato",
+        "tecnologia": "2G+4G+5G",
+        "localita": "Reggiane - Vasco Agosti",
+        "fonte": "Piani Gestori SRB 2027 (Bozza preliminare · 2 gestori acquisiti)",
+        "precisione": "Coordinate da Piano Gestore 2027 (EPSG:25832 / WGS84 verificate)"
+      }
+    }
+  ]
+}

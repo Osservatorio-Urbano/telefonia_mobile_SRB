@@ -1,13 +1,15 @@
 import React from 'react';
-import { SRBItem, AmbitoItem, LayerVisibility, KPIStats } from '../types';
+import { SRBItem, ImpiantoEsistenteItem, AmbitoItem, LayerVisibility, KPIStats, ProgramYear } from '../types';
 import { MapView } from './MapView';
 import { KpiCards } from './KpiCards';
 import { LegendPanel } from './LegendPanel';
 import { APP_CONFIG } from '../config';
 
 interface PlanOverviewPageProps {
+  selectedYear: ProgramYear;
   items: SRBItem[];
   filteredItems: SRBItem[];
+  impiantiEsistenti: ImpiantoEsistenteItem[];
   selectedItem: SRBItem | null;
   onSelectItem: (item: SRBItem | null) => void;
   layers: LayerVisibility;
@@ -23,8 +25,10 @@ interface PlanOverviewPageProps {
 }
 
 export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
+  selectedYear,
   items,
   filteredItems,
+  impiantiEsistenti,
   selectedItem,
   onSelectItem,
   layers,
@@ -32,12 +36,14 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
   ambitiGeo,
   confineGeo,
   bufferGeo,
-  ambitiList,
+  ambitiList: _ambitiList,
   kpis,
   activeAmbito,
   onSelectAmbito,
   onNavigateToAnalysis
 }) => {
+  const progInfo = APP_CONFIG.programs[selectedYear];
+
   return (
     <div className="flex-1 flex flex-col lg:flex-row h-full w-full overflow-hidden relative">
       {/* 70% MAPPA (WebGIS Full-Featured) */}
@@ -45,6 +51,7 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
         <MapView
           items={items}
           filteredItems={filteredItems}
+          impiantiEsistenti={impiantiEsistenti}
           selectedItem={selectedItem}
           onSelectItem={onSelectItem}
           layers={layers}
@@ -54,6 +61,7 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
           bufferGeo={bufferGeo}
           activeAmbito={activeAmbito}
           stats={kpis}
+          selectedYear={selectedYear}
           className="w-full h-full"
         />
 
@@ -85,16 +93,22 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
 
       {/* 30% PANNELLO INFORMATIVO (Tavola di Piano Digitale) */}
       <div className="w-full lg:w-[30%] h-[45%] lg:h-full overflow-y-auto custom-scrollbar p-3.5 md:p-4 bg-surface-subtle border-t lg:border-t-0 lg:border-l border-ink/8 flex flex-col gap-3.5 order-2 lg:order-2 shrink-0">
-        
+
         {/* Tavola di Piano: Titolo & Sottotitolo Istituzionale */}
         <div className="p-3.5 rounded-2xl bg-white border border-ink/8 shadow-card">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-1.5 text-teal font-extrabold text-[11px] uppercase tracking-wider">
-              <i className="ph-bold ph-buildings text-sm"></i>
-              <span>Tavola di Piano Ufficiale</span>
+          <div className="flex items-center justify-between gap-2">
+            <div className={`flex items-center gap-1.5 font-extrabold text-[11px] uppercase tracking-wider ${
+              progInfo.isDraft ? 'text-amber-700' : 'text-teal'
+            }`}>
+              <i className={`ph-bold ${progInfo.isDraft ? 'ph-flask' : 'ph-buildings'} text-sm`}></i>
+              <span>{progInfo.isDraft ? 'Tavola Preliminare (Bozza)' : 'Tavola di Piano Ufficiale'}</span>
             </div>
-            <span className="px-2 py-0.5 rounded-full text-[9px] font-black uppercase bg-teal-surface text-teal border border-teal/20">
-              ANNO {APP_CONFIG.year}
+            <span className={`px-2 py-0.5 rounded-full text-[9px] font-black uppercase border ${
+              progInfo.isDraft
+                ? 'bg-amber-50 text-amber-800 border-amber-200'
+                : 'bg-teal-surface text-teal border-teal/20'
+            }`}>
+              ANNO {selectedYear}
             </span>
           </div>
 
@@ -105,12 +119,21 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
             PROGRAMMA STAZIONI RADIO BASE
           </h2>
           <p className="text-[11px] text-ink-muted mt-1 leading-snug font-medium">
-            Quadro territoriale delle aree di ricerca per la telefonia mobile e dei siti puntuali oggetto di istanza.
+            {progInfo.isDraft
+              ? 'Quadro preliminare delle proposte 2027 e degli impianti esistenti censiti dai primi 2 piani gestori acquisiti.'
+              : 'Quadro territoriale delle aree di ricerca per la telefonia mobile e dei siti puntuali oggetto di istanza.'}
           </p>
+
+          {progInfo.notice && (
+            <div className="mt-2.5 p-2.5 rounded-xl bg-amber-50/90 border border-amber-200 text-[10px] text-amber-900 leading-snug flex items-start gap-2">
+              <i className="ph-bold ph-warning-circle text-amber-600 text-sm shrink-0 mt-0.5"></i>
+              <span>{progInfo.notice}</span>
+            </div>
+          )}
         </div>
 
         {/* KPI Sintetici Control Room */}
-        <KpiCards stats={kpis} />
+        <KpiCards stats={kpis} selectedYear={selectedYear} />
 
         {/* Elemento Selezionato Preview (se attivo) */}
         {selectedItem && (
@@ -128,7 +151,7 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
               </button>
             </div>
             <div className="flex items-center gap-2">
-              <span className="text-base font-black text-ink">{selectedItem.id_pubblico}</span>
+              <span className="text-base font-black text-ink">{APP_CONFIG.formatProposalCode(selectedItem.id_pubblico)}</span>
               <span className={`px-2 py-0.5 rounded-full text-[9.5px] font-extrabold ${
                 selectedItem.persistenza === 'nuova_area'
                   ? 'bg-pink-100 text-srb-fuchsia'
@@ -136,7 +159,11 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
                   ? 'bg-sky-100 text-sky-700'
                   : 'bg-slate-100 text-slate-700'
               }`}>
-                {selectedItem.persistenza === 'nuova_area' ? 'Nuova 2026' : selectedItem.tipo === 'sito_puntuale' ? 'Sito Puntuale' : 'Già presente 2025'}
+                {selectedItem.persistenza === 'nuova_area'
+                  ? `Nuova ${selectedItem.anno}`
+                  : selectedItem.tipo === 'sito_puntuale'
+                  ? 'Sito Puntuale'
+                  : 'Già nel piano prec.'}
               </span>
             </div>
             <p className="text-xs font-semibold text-ink mt-1">
@@ -151,7 +178,7 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
         )}
 
         {/* Legenda & Layer Control */}
-        <LegendPanel layers={layers} onToggleLayer={onToggleLayer} stats={kpis} />
+        <LegendPanel layers={layers} onToggleLayer={onToggleLayer} stats={kpis} selectedYear={selectedYear} />
 
         {/* Call to Action: Vai ad Analisi Territoriale */}
         <div className="p-3 rounded-2xl bg-gradient-to-br from-teal-soft to-white border border-teal/20 shadow-xs flex items-center justify-between">

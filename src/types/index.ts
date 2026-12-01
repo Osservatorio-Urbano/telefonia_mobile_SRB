@@ -1,3 +1,5 @@
+export type ProgramYear = 2026 | 2027;
+
 export type TipoProposta = 'area_ricerca' | 'sito_puntuale';
 
 export type PersistenzaProposta = 'gia_presente' | 'nuova_area' | 'sito_puntuale_istanza';
@@ -25,6 +27,19 @@ export interface SRBItem {
   coordinates: [number, number]; // [lng, lat]
 }
 
+export interface ImpiantoEsistenteItem {
+  id_pubblico: string;
+  anno: number;
+  anno_realizzazione: number | null;
+  ambito: AmbitoLettera | string;
+  stato_impianto: string;
+  tecnologia: string;
+  localita: string;
+  fonte: string;
+  precisione: string;
+  coordinates: [number, number]; // [lng, lat]
+}
+
 export interface AmbitoItem {
   id: string;
   codice: string;
@@ -46,6 +61,7 @@ export interface FilterState {
 export interface LayerVisibility {
   areeRicerca: boolean;
   sitiPuntuali: boolean;
+  impiantiEsistenti: boolean;
   buffer150m: boolean;
   ambiti: boolean;
   confineComunale: boolean;
@@ -61,6 +77,7 @@ export interface KPIStats {
   nuoveAree: number;
   giaPresenti: number;
   sitiPuntuali: number;
+  impiantiEsistenti: number;
   ambitiInteressati: number;
   nuovoImpiantoCount: number;
   potenziamentoCount: number;

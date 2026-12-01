@@ -1,11 +1,12 @@
-import React, { useState } from 'react';
-import { SRBItem } from '../types';
+import React, { useEffect, useState } from 'react';
+import { SRBItem, ProgramYear } from '../types';
 import { APP_CONFIG } from '../config';
 
 interface ProposalTableProps {
   items: SRBItem[];
   selectedItem: SRBItem | null;
   onSelectItem: (item: SRBItem) => void;
+  selectedYear?: ProgramYear;
   compact?: boolean;
 }
 
@@ -13,10 +14,17 @@ export const ProposalTable: React.FC<ProposalTableProps> = ({
   items,
   selectedItem,
   onSelectItem,
+  selectedYear = APP_CONFIG.year,
   compact = false
 }) => {
   const [currentPage, setCurrentPage] = useState(1);
   const pageSize = 12;
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [items.length, selectedYear]);
+
+  const fileSuffix = selectedYear === 2027 ? '2027_bozza' : String(selectedYear);
 
   const totalPages = Math.ceil(items.length / pageSize) || 1;
   const paginatedItems = items.slice((currentPage - 1) * pageSize, currentPage * pageSize);
@@ -64,7 +72,7 @@ export const ProposalTable: React.FC<ProposalTableProps> = ({
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', `reggio_emilia_srb_programma_2026_sanitizzato.csv`);
+    link.setAttribute('download', `reggio_emilia_srb_programma_${fileSuffix}_sanitizzato.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -103,7 +111,7 @@ export const ProposalTable: React.FC<ProposalTableProps> = ({
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', `reggio_emilia_srb_2026_sanitizzato.geojson`);
+    link.setAttribute('download', `reggio_emilia_srb_${fileSuffix}_sanitizzato.geojson`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useMemo } from 'react';
-import { ActivePage, FilterState, LayerVisibility, SRBItem, KPIStats } from '../types';
+import { ActivePage, FilterState, LayerVisibility, SRBItem, KPIStats, ProgramYear } from '../types';
 import { APP_CONFIG } from '../config';
 import { loadSRBData, LoadedData } from '../data/dataLoader';
 import { TopNavigation } from './TopNavigation';
@@ -12,6 +12,9 @@ export const AppShell: React.FC = () => {
   const [data, setData] = useState<LoadedData | null>(null);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
+
+  // Selected Program Year (2026 Ufficiale | 2027 Bozza)
+  const [selectedYear, setSelectedYear] = useState<ProgramYear>(APP_CONFIG.year);
 
   // App Navigation
   const [activePage, setActivePage] = useState<ActivePage>('piano');
@@ -46,11 +49,29 @@ export const AppShell: React.FC = () => {
       });
   }, []);
 
+  const currentYearData = useMemo(() => {
+    if (!data) return null;
+    return data.byYear[selectedYear];
+  }, [data, selectedYear]);
+
+  const handleSelectYear = (year: ProgramYear) => {
+    if (year === selectedYear) return;
+    setSelectedYear(year);
+    setSelectedItem(null);
+    setFilters({
+      ambito: 'TUTTI',
+      stato: 'TUTTI',
+      tipo: 'TUTTI',
+      tipoIntervento: 'TUTTI',
+      searchQuery: ''
+    });
+  };
+
   // Filtered items based on filter state
   const filteredItems = useMemo(() => {
-    if (!data) return [];
+    if (!currentYearData) return [];
 
-    return data.items.filter(item => {
+    return currentYearData.items.filter(item => {
       // 1. Ambito Filter
       if (filters.ambito !== 'TUTTI') {
         const itemAmb = item.ambito;
@@ -89,7 +110,7 @@ export const AppShell: React.FC = () => {
 
       return true;
     });
-  }, [data, filters]);
+  }, [currentYearData, filters]);
 
   // Filtered KPIs
   const filteredKpis = useMemo<KPIStats>(() => {
@@ -100,23 +121,28 @@ export const AppShell: React.FC = () => {
     const ambitiSet = new Set(filteredItems.map(i => i.ambito));
     const ambitiInteressati = ambitiSet.size;
 
-    const nuovoImpiantoCount = filteredItems.filter(i => i.tipo_intervento === 'nuovo_impianto').length;
-    const potenziamentoCount = filteredItems.filter(i => i.tipo_intervento === 'potenziamento').length;
-    const coSitingCount = filteredItems.filter(i => i.tipo_intervento === 'co_siting').length;
-    const delocalizzazioneCount = filteredItems.filter(i => i.tipo_intervento === 'delocalizzazione').length;
+    const existingList = currentYearData?.impiantiEsistenti || [];
+    const filteredExistingCount = filters.ambito === 'TUTTI'
+      ? existingList.length
+      : existingList.filter(e =>
+          filters.ambito === 'CENTRO STORICO'
+            ? e.ambito === 'CENTRO STORICO' || e.ambito === 'CS'
+            : e.ambito === filters.ambito
+        ).length;
 
     return {
       totaleAree,
       nuoveAree,
       giaPresenti,
       sitiPuntuali,
+      impiantiEsistenti: filteredExistingCount,
       ambitiInteressati,
-      nuovoImpiantoCount,
-      potenziamentoCount,
-      coSitingCount,
-      delocalizzazioneCount
+      nuovoImpiantoCount: filteredItems.filter(i => i.tipo_intervento === 'nuovo_impianto').length,
+      potenziamentoCount: filteredItems.filter(i => i.tipo_intervento === 'potenziamento').length,
+      coSitingCount: filteredItems.filter(i => i.tipo_intervento === 'co_siting').length,
+      delocalizzazioneCount: filteredItems.filter(i => i.tipo_intervento === 'delocalizzazione').length
     };
-  }, [filteredItems]);
+  }, [filteredItems, currentYearData, filters.ambito]);
 
   const handleToggleLayer = (key: keyof LayerVisibility) => {
     setLayers(prev => ({ ...prev, [key]: !prev[key] }));
@@ -138,7 +164,7 @@ export const AppShell: React.FC = () => {
       <div className="h-full w-full flex flex-col items-center justify-center bg-surface-subtle gap-3">
         <div className="h-10 w-10 border-4 border-teal border-t-transparent rounded-full animate-spin"></div>
         <div className="text-sm font-extrabold text-ink tracking-tight">
-          Caricamento Programma Stazioni Radio Base 2026...
+          Caricamento Programma Stazioni Radio Base...
         </div>
         <div className="text-xs text-ink-muted">
           Comune di Reggio Emilia · WebGIS Istituzionale
@@ -147,7 +173,7 @@ export const AppShell: React.FC = () => {
     );
   }
 
-  if (loadError || !data) {
+  if (loadError || !data || !currentYearData) {
     return (
       <div className="h-full w-full flex flex-col items-center justify-center p-6 text-center">
         <div className="h-12 w-12 rounded-full bg-red-100 text-red-600 flex items-center justify-center mb-3">
@@ -165,7 +191,8 @@ export const AppShell: React.FC = () => {
       <TopNavigation
         activePage={activePage}
         setActivePage={setActivePage}
-        selectedYear={APP_CONFIG.year}
+        selectedYear={selectedYear}
+        onSelectYear={handleSelectYear}
         onResetMap={handleResetMap}
         onOpenCompareModal={() => setIsCompareModalOpen(true)}
       />
@@ -174,17 +201,19 @@ export const AppShell: React.FC = () => {
       <main className="flex-1 w-full h-[calc(100vh-56px)] overflow-hidden flex flex-col relative">
         {activePage === 'piano' && (
           <PlanOverviewPage
-            items={data.items}
+            selectedYear={selectedYear}
+            items={currentYearData.items}
             filteredItems={filteredItems}
+            impiantiEsistenti={currentYearData.impiantiEsistenti}
             selectedItem={selectedItem}
             onSelectItem={setSelectedItem}
             layers={layers}
             onToggleLayer={handleToggleLayer}
             ambitiGeo={data.ambitiGeo}
             confineGeo={data.confineGeo}
-            bufferGeo={data.bufferGeo}
+            bufferGeo={currentYearData.bufferGeo}
             ambitiList={data.ambitiList}
-            kpis={data.kpis}
+            kpis={currentYearData.kpis}
             activeAmbito={filters.ambito}
             onSelectAmbito={(amb) => setFilters(f => ({ ...f, ambito: amb }))}
             onNavigateToAnalysis={() => setActivePage('analisi')}
@@ -193,8 +222,10 @@ export const AppShell: React.FC = () => {
 
         {activePage === 'analisi' && (
           <TerritorialAnalysisPage
-            items={data.items}
+            selectedYear={selectedYear}
+            items={currentYearData.items}
             filteredItems={filteredItems}
+            impiantiEsistenti={currentYearData.impiantiEsistenti}
             selectedItem={selectedItem}
             onSelectItem={setSelectedItem}
             filters={filters}
@@ -203,14 +234,14 @@ export const AppShell: React.FC = () => {
             onToggleLayer={handleToggleLayer}
             ambitiGeo={data.ambitiGeo}
             confineGeo={data.confineGeo}
-            bufferGeo={data.bufferGeo}
+            bufferGeo={currentYearData.bufferGeo}
             ambitiList={data.ambitiList}
             filteredKpis={filteredKpis}
           />
         )}
 
         {activePage === 'info' && (
-          <InformationPage />
+          <InformationPage selectedYear={selectedYear} />
         )}
       </main>
 
@@ -218,7 +249,15 @@ export const AppShell: React.FC = () => {
       <CompareProgramsModal
         isOpen={isCompareModalOpen}
         onClose={() => setIsCompareModalOpen(false)}
-        currentYear={APP_CONFIG.year}
+        currentYear={selectedYear}
+        kpisByYear={{
+          2026: data.byYear[2026].kpis,
+          2027: data.byYear[2027].kpis
+        }}
+        onSwitchToYear={(yr) => {
+          handleSelectYear(yr);
+          setIsCompareModalOpen(false);
+        }}
       />
     </div>
   );

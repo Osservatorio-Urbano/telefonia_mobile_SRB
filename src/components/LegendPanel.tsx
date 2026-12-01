@@ -1,29 +1,38 @@
 import React from 'react';
-import { LayerVisibility, KPIStats } from '../types';
+import { LayerVisibility, KPIStats, ProgramYear } from '../types';
 import { APP_CONFIG } from '../config';
 
 interface LegendPanelProps {
   layers: LayerVisibility;
   onToggleLayer: (key: keyof LayerVisibility) => void;
   stats?: KPIStats;
+  selectedYear?: ProgramYear;
 }
 
 export const LegendPanel: React.FC<LegendPanelProps> = ({
   layers,
   onToggleLayer,
-  stats
+  stats,
+  selectedYear = APP_CONFIG.year
 }) => {
+  const isDraft = APP_CONFIG.programs[selectedYear]?.isDraft;
+  const shortYear = String(selectedYear).slice(-2);
+
   return (
     <div className="flex flex-col gap-3 p-3.5 rounded-2xl bg-white border border-ink/8 shadow-card text-xs">
-      {/* Header Tematizzazione GIS - Conforme all'Esempio Ufficiale */}
+      {/* Header Tematizzazione GIS */}
       <div className="pb-2 border-b border-ink/8">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-1.5 font-black text-ink tracking-tight uppercase text-[11px]">
             <i className="ph-bold ph-palette text-teal text-sm"></i>
-            <span>TEMATIZZAZIONE GIS PIANO {APP_CONFIG.year}</span>
+            <span>TEMATIZZAZIONE GIS PIANO {selectedYear}</span>
           </div>
-          <span className="px-1.5 py-0.5 rounded text-[9px] font-black uppercase bg-teal-surface text-teal border border-teal/20">
-            SIT Ufficiale
+          <span className={`px-1.5 py-0.5 rounded text-[9px] font-black uppercase border ${
+            isDraft
+              ? 'bg-amber-50 text-amber-800 border-amber-200'
+              : 'bg-teal-surface text-teal border-teal/20'
+          }`}>
+            {isDraft ? 'Bozza' : 'SIT Ufficiale'}
           </span>
         </div>
         <span className="text-[10px] text-ink-muted font-medium mt-0.5 block">
@@ -122,19 +131,50 @@ export const LegendPanel: React.FC<LegendPanelProps> = ({
           </span>
         </div>
 
-        {/* Sito Puntuale Istanza (Pin) */}
-        <div className="flex items-center justify-between py-1 px-2 rounded-lg bg-sky-50/60 border border-sky-200">
-          <div className="flex items-center gap-2">
-            <div className="w-4 h-4 flex items-center justify-center text-sky-600">
-              <i className="ph-fill ph-map-pin text-base"></i>
+        {/* Sito Puntuale Istanza (Pin) - visibile quando presenti siti puntuali */}
+        {(!stats || stats.sitiPuntuali > 0) && (
+          <div className="flex items-center justify-between py-1 px-2 rounded-lg bg-sky-50/60 border border-sky-200">
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 flex items-center justify-center text-sky-600">
+                <i className="ph-fill ph-map-pin text-base"></i>
+              </div>
+              <span className="font-bold text-sky-900 text-[11px]">Sito puntuale (Istanza)</span>
             </div>
-            <span className="font-bold text-sky-900 text-[11px]">Sito puntuale (Istanza 2025)</span>
+            <span className="px-1.5 py-0.2 rounded text-[9px] font-extrabold bg-sky-100 text-sky-800">
+              Pin 📍
+            </span>
           </div>
-          <span className="px-1.5 py-0.2 rounded text-[9px] font-extrabold bg-sky-100 text-sky-800">
-            Pin 📍
-          </span>
-        </div>
+        )}
       </div>
+
+      {/* 2b. IMPIANTI ESISTENTI / AUTORIZZATI (disponibile su Bozza 2027) */}
+      {stats && stats.impiantiEsistenti > 0 && (
+        <div className="space-y-1.5 pt-1.5 border-t border-ink/8">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <span className="h-3 w-3 rounded-[3px] rotate-45 bg-emerald-700 border border-white shadow-xs shrink-0"></span>
+              <div>
+                <span className="text-[10px] font-black uppercase tracking-wider text-ink-muted block leading-tight">
+                  IMPIANTI ESISTENTI CENSITI
+                </span>
+                <span className="text-[10px] text-ink font-semibold">
+                  Autorizzati / in corso ({stats.impiantiEsistenti})
+                </span>
+              </div>
+            </div>
+            <button
+              onClick={() => onToggleLayer('impiantiEsistenti')}
+              className={`px-2 py-0.5 rounded text-[9.5px] font-extrabold transition-colors ${
+                layers.impiantiEsistenti
+                  ? 'bg-emerald-700 text-white'
+                  : 'bg-slate-100 text-slate-500 hover:bg-slate-200'
+              }`}
+            >
+              {layers.impiantiEsistenti ? 'Attivo' : 'Nascosto'}
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* 3. ETICHETTA (Codice univoco proposta) */}
       <div className="space-y-1.5 pt-1.5 border-t border-ink/8">
@@ -144,7 +184,7 @@ export const LegendPanel: React.FC<LegendPanelProps> = ({
               ETICHETTA CARTOGRAFICA
             </span>
             <span className="text-[10.5px] text-ink font-semibold">
-              Codice univoco (es. <span className="text-teal font-extrabold">RE-26-xxx</span>)
+              Codice univoco (es. <span className="text-teal font-extrabold">RE-{shortYear}-xxx</span>)
             </span>
           </div>
           <label className="flex items-center gap-1.5 cursor-pointer">
@@ -186,8 +226,8 @@ export const LegendPanel: React.FC<LegendPanelProps> = ({
           <button
             onClick={() => onToggleLayer('buffer150m')}
             className={`px-2 py-0.5 rounded text-[9.5px] font-extrabold transition-colors ${
-              layers.buffer150m 
-                ? 'bg-teal text-white' 
+              layers.buffer150m
+                ? 'bg-teal text-white'
                 : 'bg-slate-100 text-slate-500 hover:bg-slate-200'
             }`}
           >

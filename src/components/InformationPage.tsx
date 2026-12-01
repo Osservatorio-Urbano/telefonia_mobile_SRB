@@ -1,7 +1,13 @@
 import React from 'react';
+import { ProgramYear } from '../types';
 import { APP_CONFIG } from '../config';
 
-export const InformationPage: React.FC = () => {
+interface InformationPageProps {
+  selectedYear?: ProgramYear;
+}
+
+export const InformationPage: React.FC<InformationPageProps> = ({ selectedYear = APP_CONFIG.year }) => {
+  const progInfo = APP_CONFIG.programs[selectedYear];
   return (
     <div className="flex-1 overflow-y-auto custom-scrollbar p-4 md:p-8 bg-surface-subtle">
       <div className="max-w-4xl mx-auto space-y-6">
@@ -17,7 +23,7 @@ export const InformationPage: React.FC = () => {
               Regolamento e Programma Annuale SRB
             </h1>
             <p className="text-xs md:text-sm font-semibold text-teal uppercase tracking-tight mt-0.5">
-              Comune di Reggio Emilia · Programma Annuale 2026
+              Comune di Reggio Emilia · {progInfo.label}
             </p>
           </div>
 

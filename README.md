@@ -46,23 +46,28 @@ Il progetto riprende fedelmente la struttura, la filosofia grafica e il design s
 
 ## 📂 Struttura Dataset Pubblici Sanitizzati
 
-I dataset sono archiviati in `/public/data/` e completamente anonimizzati:
-- `aree_ricerca_2026.geojson`: 97 aree di ricerca (8 novità 2026 + 89 confermate dal 2025).
-- `siti_puntuali_2026.geojson`: 11 siti puntuali oggetto di istanza autorizzativa.
+I dataset sono archiviati in `/public/data/` e completamente anonimizzati (nessun nome né codice operatore):
+- `aree_ricerca_2026.geojson`: 97 aree di ricerca del Programma Annuale 2026 (8 novità 2026 + 89 confermate dal 2025).
+- `siti_puntuali_2026.geojson`: 11 siti puntuali oggetto di istanza autorizzativa (2026).
+- `aree_ricerca_2027_bozza.geojson`: 41 aree di ricerca preliminari del Programma 2027 (bozza da 2 piani gestori acquisiti: 5 novità 2027 + 36 confermate).
+- `siti_puntuali_2027_bozza.geojson`: contenitore predisposto per eventuali istanze puntuali 2027.
+- `impianti_esistenti_2027_bozza.geojson`: 141 impianti esistenti/autorizzati censiti nella bozza 2027 (layer attivabile da legenda).
 - `ambiti.geojson`: 9 ambiti territoriali (A–H e Centro Storico).
 - `confine_comune.geojson`: perimetro amministrativo del Comune di Reggio Emilia.
 
 ---
 
-## 💻 Avvio e Build
+## 💻 Avvio, Build e Pubblicazione GitHub Pages
 
 ```bash
 # Avvio in modalità sviluppo
 npm run dev
 
-# Compilazione di produzione
+# Compilazione di produzione in /docs (pronta per GitHub Pages)
 npm run build
 
 # Anteprima build
 npm run preview
 ```
+
+Su GitHub abilitare **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `/docs`**.

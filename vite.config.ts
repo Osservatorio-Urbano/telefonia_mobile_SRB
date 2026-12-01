@@ -10,7 +10,8 @@ export default defineConfig({
     host: true
   },
   build: {
-    outDir: 'dist',
-    sourcemap: true
+    outDir: 'docs',
+    emptyOutDir: true,
+    sourcemap: false
   }
 });

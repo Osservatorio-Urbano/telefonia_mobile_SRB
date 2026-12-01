@@ -1,0 +1,280 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.592,
+          44.7088
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S01",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Pieve Modolena - Viale Martiri di Piazza Tien An Men / Parco Meridiana",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6085,
+          44.6902
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S02",
+        "anno": 2026,
+        "ambito": "B",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Regina Pacis - Via Gorizia / Campo Sportivo Gino Lari-Davide Rabotti",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5695,
+          44.6645
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S03",
+        "anno": 2026,
+        "ambito": "C",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "San Rigo - Scuole Ghiarda / Via San Rigo",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "Concluso con autorizzazione",
+        "note": "Corrisponde al sito puntuale sottostante il contrassegno n. 73 richiamato nel testo ufficiale della Relazione Tecnica",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6128,
+          44.686
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S04",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Crocetta Ovest - Via Fratelli Rosselli / Parco I Platani",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6225,
+          44.683
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S05",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Crocetta - Viale Umberto I / Via Monte Cavalbiano (SS63)",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636,
+          44.6835
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S06",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Rosta Nuova - Viale Risorgimento / Arcisp. Santa Maria Nuova",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.621,
+          44.673
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S07",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "San Pellegrino - Viale Lelio Basso / Torrente Crostolo",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6385,
+          44.6655
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S08",
+        "anno": 2026,
+        "ambito": "D",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Buco del Signore - Via Danubio / Asse Tangenziale Sud SS722 var",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "co_siting"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.648,
+          44.6895
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S09",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Ospizio - Via Emilia all'Ospizio / Polo Commerciale Mirabello",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "potenziamento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.678,
+          44.673
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S10",
+        "anno": 2026,
+        "ambito": "E",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "San Maurizio Est - Via Emilia Est / Polo Alberghiero SS9",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "nuovo_impianto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6675,
+          44.6465
+        ]
+      },
+      "properties": {
+        "id_pubblico": "RE26-S11",
+        "anno": 2026,
+        "ambito": "F",
+        "tipo": "sito_puntuale",
+        "stato": "istanza",
+        "persistenza": "sito_puntuale_istanza",
+        "localita": "Gavasseto - Via Ezio Comparoni / Centro Florovivaistico",
+        "raggio_m": null,
+        "fonte": "Programma Annuale SRB 2026",
+        "precisione": "Posizione ricostruita da cartografia pubblicata",
+        "procedimento": "In itinere",
+        "note": "Localizzazione oggetto di specifica istanza autorizzativa ai sensi dell'art. 10 del Regolamento Comunale",
+        "tipo_intervento": "co_siting"
+      }
+    }
+  ]
+}

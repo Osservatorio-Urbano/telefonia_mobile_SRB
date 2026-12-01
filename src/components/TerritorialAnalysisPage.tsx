@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
-import { SRBItem, AmbitoItem, FilterState, LayerVisibility, KPIStats } from '../types';
+import { SRBItem, ImpiantoEsistenteItem, AmbitoItem, FilterState, LayerVisibility, KPIStats, ProgramYear } from '../types';
+import { APP_CONFIG } from '../config';
 import { MapView } from './MapView';
 import { FiltersPanel } from './FiltersPanel';
 import { ProposalTable } from './ProposalTable';
 
 interface TerritorialAnalysisPageProps {
+  selectedYear: ProgramYear;
   items: SRBItem[];
   filteredItems: SRBItem[];
+  impiantiEsistenti: ImpiantoEsistenteItem[];
   selectedItem: SRBItem | null;
   onSelectItem: (item: SRBItem | null) => void;
   filters: FilterState;
@@ -23,8 +26,10 @@ interface TerritorialAnalysisPageProps {
 type ViewLayout = 'split' | 'map' | 'table';
 
 export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = ({
+  selectedYear,
   items,
   filteredItems,
+  impiantiEsistenti,
   selectedItem,
   onSelectItem,
   filters,
@@ -40,6 +45,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
   const [layout, setLayout] = useState<ViewLayout>('split');
 
   const totalProposte = filteredKpis.totaleAree + filteredKpis.sitiPuntuali;
+  const progInfo = APP_CONFIG.programs[selectedYear];
 
   return (
     <div className="flex-1 flex flex-col h-full w-full overflow-hidden p-3 md:p-4 gap-3 bg-surface-subtle">
@@ -58,14 +64,21 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
               <span className="px-2 py-0.2 rounded-full text-[9.5px] font-black uppercase bg-teal-surface text-teal border border-teal/20">
                 {totalProposte} Risultati
               </span>
+              {progInfo.isDraft && (
+                <span className="px-2 py-0.2 rounded-full text-[9.5px] font-black uppercase bg-amber-50 text-amber-800 border border-amber-200">
+                  Bozza 2027
+                </span>
+              )}
             </div>
             <span className="text-[10px] text-ink-muted font-medium hidden sm:block">
-              Cartografia interattiva e archivio interrogabile del Programma SRB 2026
+              {progInfo.isDraft
+                ? 'Cartografia preliminare e archivio interrogabile · Programma SRB 2027 (2 gestori acquisiti)'
+                : `Cartografia interattiva e archivio interrogabile del Programma SRB ${selectedYear}`}
             </span>
           </div>
         </div>
 
-        {/* Thematic KPI Pills Bar (Colori e Tipologie Ufficiali da Mockup) */}
+        {/* Thematic KPI Pills Bar */}
         <div className="hidden xl:flex items-center gap-1.5">
           <div className="flex items-center gap-1.5 px-2 py-1 rounded-xl bg-surface-subtle border border-ink/8 text-xs font-semibold">
             <span className="text-ink-muted text-[10.5px]">Totale:</span>
@@ -148,7 +161,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
 
       {/* Main Content Area based on Layout */}
       <div className="flex-1 min-h-0 overflow-hidden">
-        {/* LAYOUT 1: SPLIT VIEW (Default - 58% Map on Left, 42% Filters + Table on Right) */}
+        {/* LAYOUT 1: SPLIT VIEW */}
         {layout === 'split' && (
           <div className="h-full w-full flex flex-col lg:flex-row gap-3 min-h-0 overflow-hidden">
             {/* Left: Prominent Map (58% width) */}
@@ -156,6 +169,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
               <MapView
                 items={items}
                 filteredItems={filteredItems}
+                impiantiEsistenti={impiantiEsistenti}
                 selectedItem={selectedItem}
                 onSelectItem={onSelectItem}
                 layers={layers}
@@ -167,13 +181,13 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                 onSelectAmbito={(amb) => onFilterChange({ ...filters, ambito: amb })}
                 showQuickAmbitoBar={false}
                 stats={filteredKpis}
+                selectedYear={selectedYear}
                 className="w-full h-full"
               />
             </div>
 
             {/* Right: Filters & Synchronized Table (42% width) */}
             <div className="w-full lg:w-[42%] h-[52%] lg:h-full flex flex-col gap-2.5 min-h-0">
-              {/* Compact Filters at top of column */}
               <FiltersPanel
                 filters={filters}
                 onFilterChange={onFilterChange}
@@ -182,12 +196,12 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                 compact={true}
               />
 
-              {/* Synchronized Table taking all remaining height */}
               <div className="flex-1 min-h-0">
                 <ProposalTable
                   items={filteredItems}
                   selectedItem={selectedItem}
                   onSelectItem={onSelectItem}
+                  selectedYear={selectedYear}
                   compact={true}
                 />
               </div>
@@ -201,6 +215,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
             <MapView
               items={items}
               filteredItems={filteredItems}
+              impiantiEsistenti={impiantiEsistenti}
               selectedItem={selectedItem}
               onSelectItem={onSelectItem}
               layers={layers}
@@ -212,10 +227,10 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
               onSelectAmbito={(amb) => onFilterChange({ ...filters, ambito: amb })}
               showQuickAmbitoBar={true}
               stats={filteredKpis}
+              selectedYear={selectedYear}
               className="w-full h-full"
             />
 
-            {/* Selected item preview floating card in bottom-right */}
             {selectedItem && (
               <div className="absolute bottom-16 right-4 max-w-sm p-3.5 rounded-2xl bg-white/95 backdrop-blur-md border border-ink/10 shadow-float z-20 animate-fadeIn">
                 <div className="flex items-center justify-between pb-1 mb-1 border-b border-ink/8">
@@ -230,7 +245,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                   </button>
                 </div>
                 <div className="flex items-center gap-2">
-                  <span className="text-base font-black text-ink">{selectedItem.id_pubblico}</span>
+                  <span className="text-base font-black text-ink">{APP_CONFIG.formatProposalCode(selectedItem.id_pubblico)}</span>
                   <span className={`px-2 py-0.5 rounded-full text-[9px] font-black uppercase ${
                     selectedItem.persistenza === 'nuova_area'
                       ? 'bg-pink-100 text-srb-fuchsia'
@@ -238,7 +253,11 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                       ? 'bg-sky-100 text-sky-700'
                       : 'bg-slate-100 text-slate-700'
                   }`}>
-                    {selectedItem.persistenza === 'nuova_area' ? 'Nuova 2026' : selectedItem.tipo === 'sito_puntuale' ? 'Sito Puntuale' : 'Già presente 2025'}
+                    {selectedItem.persistenza === 'nuova_area'
+                      ? `Nuova ${selectedItem.anno}`
+                      : selectedItem.tipo === 'sito_puntuale'
+                      ? 'Sito Puntuale'
+                      : 'Già presente'}
                   </span>
                 </div>
                 <div className="text-xs font-semibold text-ink mt-1">
@@ -255,7 +274,6 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
         {/* LAYOUT 3: FULL TABLE VIEW */}
         {layout === 'table' && (
           <div className="h-full w-full flex flex-col gap-2.5 min-h-0">
-            {/* Filter toolbar */}
             <FiltersPanel
               filters={filters}
               onFilterChange={onFilterChange}
@@ -264,7 +282,6 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
               compact={true}
             />
 
-            {/* Full-width table */}
             <div className="flex-1 min-h-0">
               <ProposalTable
                 items={filteredItems}
@@ -273,6 +290,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                   onSelectItem(item);
                   setLayout('split');
                 }}
+                selectedYear={selectedYear}
                 compact={false}
               />
             </div>

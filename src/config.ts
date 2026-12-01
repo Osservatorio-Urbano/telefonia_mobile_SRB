@@ -1,8 +1,28 @@
-import { BaseMapId, LayerVisibility, TipoIntervento } from './types';
+import { BaseMapId, LayerVisibility, ProgramYear, TipoIntervento } from './types';
 
 export const APP_CONFIG = {
   // Configurazione Generale
-  year: 2026,
+  year: 2026 as ProgramYear,
+  programs: {
+    2026: {
+      year: 2026 as ProgramYear,
+      label: 'Programma 2026',
+      shortLabel: '2026',
+      badge: 'Ufficiale',
+      isDraft: false,
+      subtitle: 'Programma Annuale delle Installazioni Fisse per la Telefonia Mobile 2026',
+      notice: null as string | null,
+    },
+    2027: {
+      year: 2027 as ProgramYear,
+      label: 'Programma 2027 (Bozza)',
+      shortLabel: '2027 Bozza',
+      badge: 'Bozza · 2 gestori',
+      isDraft: true,
+      subtitle: 'Programma Annuale 2027 · Bozza preliminare da piani acquisiti (in attesa di integrazione)',
+      notice: 'Dataset preliminare elaborato dai primi 2 piani gestori acquisiti con coordinate EPSG:25832/WGS84 bonificate. In attesa dei restanti piani per il consolidamento definitivo del Programma 2027.',
+    },
+  },
   bufferRadiusMeters: 150,
   bufferDiameterMeters: 300,
   municipality: "Reggio Emilia",
@@ -54,10 +74,11 @@ export const APP_CONFIG = {
   defaultLayers: {
     areeRicerca: true,
     sitiPuntuali: true,
+    impiantiEsistenti: true,
     buffer150m: true,
     ambiti: true,
     confineComunale: true,
-    etichette: true // Attivo con le etichette formato RE-26-xxx
+    etichette: true // Attivo con le etichette formato RE-26-xxx / RE-27-xxx
   } as LayerVisibility,
 
   // Tematizzazione GIS ufficiale (Conforme alle Linee Guida Comunali)

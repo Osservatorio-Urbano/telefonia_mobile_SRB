@@ -1,13 +1,14 @@
 import React, { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
-import { SRBItem, AmbitoItem, LayerVisibility, BaseMapId, KPIStats } from '../types';
+import { SRBItem, ImpiantoEsistenteItem, LayerVisibility, BaseMapId, KPIStats, ProgramYear } from '../types';
 import { APP_CONFIG } from '../config';
-import { renderProposalPopupHtml } from './ProposalPopupContent';
+import { renderProposalPopupHtml, renderExistingSitePopupHtml } from './ProposalPopupContent';
 import { LegendPanel } from './LegendPanel';
 
 interface MapViewProps {
   items: SRBItem[];
   filteredItems: SRBItem[];
+  impiantiEsistenti?: ImpiantoEsistenteItem[];
   selectedItem: SRBItem | null;
   onSelectItem: (item: SRBItem | null) => void;
   layers: LayerVisibility;
@@ -20,11 +21,13 @@ interface MapViewProps {
   className?: string;
   showQuickAmbitoBar?: boolean;
   stats?: KPIStats;
+  selectedYear?: ProgramYear;
 }
 
 export const MapView: React.FC<MapViewProps> = ({
-  items,
+  items: _items,
   filteredItems,
+  impiantiEsistenti = [],
   selectedItem,
   onSelectItem,
   layers,
@@ -36,7 +39,8 @@ export const MapView: React.FC<MapViewProps> = ({
   onSelectAmbito,
   className = '',
   showQuickAmbitoBar = false,
-  stats
+  stats,
+  selectedYear = APP_CONFIG.year
 }) => {
   const mapContainerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
@@ -46,6 +50,7 @@ export const MapView: React.FC<MapViewProps> = ({
   const confineLayerRef = useRef<L.GeoJSON | null>(null);
   const ambitiLayerRef = useRef<L.GeoJSON | null>(null);
   const bufferLayerRef = useRef<L.GeoJSON | null>(null);
+  const existingLayerRef = useRef<L.LayerGroup | null>(null);
   const markersLayerRef = useRef<L.LayerGroup | null>(null);
 
   // Map of markers by id_pubblico to open popup programmatically
@@ -81,6 +86,7 @@ export const MapView: React.FC<MapViewProps> = ({
       maxZoom: 19
     }).addTo(map);
 
+    existingLayerRef.current = L.layerGroup().addTo(map);
     markersLayerRef.current = L.layerGroup().addTo(map);
     mapRef.current = map;
 
@@ -212,6 +218,57 @@ export const MapView: React.FC<MapViewProps> = ({
       }).addTo(map);
     }
   }, [bufferGeo, layers.buffer150m, filteredItems]);
+
+  // 5b. Update Existing / Authorized Sites Layer (2027 draft)
+  useEffect(() => {
+    const map = mapRef.current;
+    const group = existingLayerRef.current;
+    if (!map || !group) return;
+
+    group.clearLayers();
+    if (!layers.impiantiEsistenti || impiantiEsistenti.length === 0) return;
+
+    impiantiEsistenti.forEach(site => {
+      if (activeAmbito !== 'TUTTI') {
+        const amb = site.ambito;
+        if (activeAmbito === 'CENTRO STORICO') {
+          if (amb !== 'CENTRO STORICO' && amb !== 'CS') return;
+        } else if (amb !== activeAmbito) {
+          return;
+        }
+      }
+
+      const [lng, lat] = site.coordinates;
+      const statoLower = (site.stato_impianto || '').toLowerCase();
+      const fill = statoLower.includes('dismesso')
+        ? '#64748B'
+        : statoLower.includes('corso') || statoLower.includes('non realizzato')
+        ? '#D97706'
+        : '#0F766E';
+
+      const icon = L.divIcon({
+        className: 'srb-existing-icon',
+        html: `
+          <div style="width: 11px; height: 11px; background: ${fill}; border: 1.5px solid #FFFFFF; border-radius: 2px; transform: rotate(45deg); box-shadow: 0 1px 3px rgba(0,0,0,0.3); cursor: pointer;"></div>
+        `,
+        iconSize: [11, 11],
+        iconAnchor: [5.5, 5.5]
+      });
+
+      const formattedCode = APP_CONFIG.formatProposalCode(site.id_pubblico);
+      const marker = L.marker([lat, lng], { icon, zIndexOffset: -200 })
+        .bindPopup(renderExistingSitePopupHtml(site), { maxWidth: 310 })
+        .bindTooltip(`
+          <div style="font-family: 'Plus Jakarta Sans', sans-serif; padding: 2px 4px; font-size: 10.5px;">
+            <div style="font-weight: 900; color: ${fill};">${formattedCode} · Impianto Esistente</div>
+            <div style="color: #132228; font-weight: 700;">${site.localita}</div>
+            <div style="color: #5A7079; font-size: 9.5px;">${site.stato_impianto} · ${site.tecnologia}</div>
+          </div>
+        `, { direction: 'top', offset: [0, -8], opacity: 0.95 });
+
+      group.addLayer(marker);
+    });
+  }, [impiantiEsistenti, layers.impiantiEsistenti, activeAmbito]);
 
   // 6. Update Markers (Search Areas & Point Sites)
   useEffect(() => {
@@ -398,7 +455,7 @@ export const MapView: React.FC<MapViewProps> = ({
 
             {showLayersMenu && (
               <div className="absolute right-0 top-10 w-72 max-h-[80vh] overflow-y-auto custom-scrollbar z-30 shadow-float rounded-2xl animate-fadeIn">
-                <LegendPanel layers={layers} onToggleLayer={onToggleLayer} stats={stats} />
+                <LegendPanel layers={layers} onToggleLayer={onToggleLayer} stats={stats} selectedYear={selectedYear} />
               </div>
             )}
           </div>
