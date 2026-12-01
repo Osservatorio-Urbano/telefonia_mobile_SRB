@@ -13,6 +13,7 @@ export interface LoadedYearData {
 
 export interface LoadedData {
   byYear: Record<ProgramYear, LoadedYearData>;
+  allImpiantiEsistenti: ImpiantoEsistenteItem[];
   ambitiGeo: GeoJSON.FeatureCollection;
   confineGeo: GeoJSON.FeatureCollection;
   ambitiList: AmbitoItem[];
@@ -187,11 +188,15 @@ export async function loadSRBData(): Promise<LoadedData> {
     quartieri: f.properties.quartieri || []
   }));
 
+  const year2026 = buildYearData(2026, aree26Geo, siti26Geo, null);
+  const year2027 = buildYearData(2027, aree27Geo, siti27Geo, esistenti27Geo);
+
   return {
     byYear: {
-      2026: buildYearData(2026, aree26Geo, siti26Geo, null),
-      2027: buildYearData(2027, aree27Geo, siti27Geo, esistenti27Geo)
+      2026: year2026,
+      2027: year2027
     },
+    allImpiantiEsistenti: year2027.impiantiEsistenti,
     ambitiGeo,
     confineGeo,
     ambitiList

@@ -1,7 +1,18 @@
-import React, { useEffect, useState, useMemo } from 'react';
-import { ActivePage, FilterState, LayerVisibility, SRBItem, KPIStats, ProgramYear } from '../types';
+import React, { useEffect, useState, useMemo, useCallback } from 'react';
+import {
+  ActivePage,
+  AddressSearchPoint,
+  FilterState,
+  ImpiantoEsistenteItem,
+  LayerVisibility,
+  SRBItem,
+  KPIStats,
+  ProgramYear,
+} from '../types';
 import { APP_CONFIG } from '../config';
 import { loadSRBData, LoadedData } from '../data/dataLoader';
+import { reverseGeocodeReggioEmilia } from '../utils/geocoding';
+import { computeProximityMatches } from '../utils/proximity';
 import { TopNavigation } from './TopNavigation';
 import { PlanOverviewPage } from './PlanOverviewPage';
 import { TerritorialAnalysisPage } from './TerritorialAnalysisPage';
@@ -32,8 +43,15 @@ export const AppShell: React.FC = () => {
     searchQuery: ''
   });
 
-  // Selected Proposal
+  // Selected Proposal & Existing Site
   const [selectedItem, setSelectedItem] = useState<SRBItem | null>(null);
+  const [selectedExistingSite, setSelectedExistingSite] = useState<ImpiantoEsistenteItem | null>(null);
+
+  // Address / Street Proximity Search State (default radius 500 m)
+  const [addressPoint, setAddressPoint] = useState<AddressSearchPoint | null>(null);
+  const [searchRadiusMeters, setSearchRadiusMeters] = useState<number>(500);
+  const [isPickingOnMap, setIsPickingOnMap] = useState<boolean>(false);
+  const [includeExistingInProximity, setIncludeExistingInProximity] = useState<boolean>(true);
 
   // Load Data on Mount
   useEffect(() => {
@@ -58,6 +76,7 @@ export const AppShell: React.FC = () => {
     if (year === selectedYear) return;
     setSelectedYear(year);
     setSelectedItem(null);
+    setSelectedExistingSite(null);
     setFilters({
       ambito: 'TUTTI',
       stato: 'TUTTI',
@@ -66,6 +85,86 @@ export const AppShell: React.FC = () => {
       searchQuery: ''
     });
   };
+
+  const handleSelectAddress = useCallback((point: AddressSearchPoint | null) => {
+    setIsPickingOnMap(false);
+    setAddressPoint(point);
+    if (point) {
+      setSearchRadiusMeters(point.radiusMeters);
+      setFilters(f =>
+        f.ambito !== 'TUTTI' || f.searchQuery !== ''
+          ? { ...f, ambito: 'TUTTI', searchQuery: '' }
+          : f
+      );
+    }
+  }, []);
+
+  const handleChangeRadius = useCallback((radiusMeters: number) => {
+    setSearchRadiusMeters(radiusMeters);
+    setAddressPoint(prev => (prev ? { ...prev, radiusMeters } : null));
+  }, []);
+
+  const handleMapPickPoint = useCallback(
+    (coords: [number, number]) => {
+      setIsPickingOnMap(false);
+      const [lng, lat] = coords;
+      const tempId = `click-${lat.toFixed(5)}-${lng.toFixed(5)}`;
+      const tempPoint: AddressSearchPoint = {
+        id: tempId,
+        label: `Punto selezionato (${lat.toFixed(5)}° N, ${lng.toFixed(5)}° E)`,
+        shortLabel: `Ricerca indirizzo in corso...`,
+        subLabel: 'Reggio Emilia (RE)',
+        coordinates: coords,
+        source: 'map_click',
+        radiusMeters: searchRadiusMeters,
+      };
+      setAddressPoint(tempPoint);
+      setFilters(f =>
+        f.ambito !== 'TUTTI' || f.searchQuery !== ''
+          ? { ...f, ambito: 'TUTTI', searchQuery: '' }
+          : f
+      );
+
+      reverseGeocodeReggioEmilia(coords).then(resolved => {
+        setAddressPoint(curr => {
+          if (!curr || curr.id !== tempId) return curr;
+          return {
+            ...resolved,
+            id: tempId,
+            radiusMeters: curr.radiusMeters,
+          };
+        });
+      });
+    },
+    [searchRadiusMeters]
+  );
+
+  // Calcolo prossimità rispetto alla via / indirizzo selezionato
+  const proximityData = useMemo(() => {
+    if (!addressPoint || !currentYearData || !data) return null;
+    return computeProximityMatches(
+      addressPoint,
+      currentYearData.items,
+      data.allImpiantiEsistenti,
+      includeExistingInProximity
+    );
+  }, [addressPoint, currentYearData, data, includeExistingInProximity]);
+
+  // Impianti esistenti da visualizzare sulla mappa:
+  // - Su 2027: tutti gli esistenti censiti
+  // - Su 2026: se è attiva la ricerca per via con "Includi esistenti", mostra quelli nel raggio cercato
+  const mapImpiantiEsistenti = useMemo(() => {
+    if (!currentYearData) return [];
+    if (currentYearData.impiantiEsistenti.length > 0) {
+      return currentYearData.impiantiEsistenti;
+    }
+    if (addressPoint && includeExistingInProximity && proximityData) {
+      return proximityData.matches
+        .filter(m => m.kind === 'esistente' && m.existingSite)
+        .map(m => m.existingSite as ImpiantoEsistenteItem);
+    }
+    return [];
+  }, [currentYearData, addressPoint, includeExistingInProximity, proximityData]);
 
   // Filtered items based on filter state
   const filteredItems = useMemo(() => {
@@ -150,6 +249,9 @@ export const AppShell: React.FC = () => {
 
   const handleResetMap = () => {
     setSelectedItem(null);
+    setSelectedExistingSite(null);
+    setAddressPoint(null);
+    setIsPickingOnMap(false);
     setFilters({
       ambito: 'TUTTI',
       stato: 'TUTTI',
@@ -204,9 +306,18 @@ export const AppShell: React.FC = () => {
             selectedYear={selectedYear}
             items={currentYearData.items}
             filteredItems={filteredItems}
-            impiantiEsistenti={currentYearData.impiantiEsistenti}
+            impiantiEsistenti={mapImpiantiEsistenti}
+            allImpiantiEsistenti={data.allImpiantiEsistenti}
             selectedItem={selectedItem}
-            onSelectItem={setSelectedItem}
+            onSelectItem={(item) => {
+              setSelectedExistingSite(null);
+              setSelectedItem(item);
+            }}
+            selectedExistingSite={selectedExistingSite}
+            onSelectExistingSite={(site) => {
+              setSelectedItem(null);
+              setSelectedExistingSite(site);
+            }}
             layers={layers}
             onToggleLayer={handleToggleLayer}
             ambitiGeo={data.ambitiGeo}
@@ -217,6 +328,17 @@ export const AppShell: React.FC = () => {
             activeAmbito={filters.ambito}
             onSelectAmbito={(amb) => setFilters(f => ({ ...f, ambito: amb }))}
             onNavigateToAnalysis={() => setActivePage('analisi')}
+            addressPoint={addressPoint}
+            defaultRadiusMeters={searchRadiusMeters}
+            onSelectAddress={handleSelectAddress}
+            onChangeRadius={handleChangeRadius}
+            isPickingOnMap={isPickingOnMap}
+            onTogglePickOnMap={() => setIsPickingOnMap(p => !p)}
+            onMapPickPoint={handleMapPickPoint}
+            includeExistingInProximity={includeExistingInProximity}
+            onToggleIncludeExisting={() => setIncludeExistingInProximity(v => !v)}
+            proximityMatches={proximityData?.matches || []}
+            proximitySummary={proximityData?.summary || null}
           />
         )}
 
@@ -225,9 +347,18 @@ export const AppShell: React.FC = () => {
             selectedYear={selectedYear}
             items={currentYearData.items}
             filteredItems={filteredItems}
-            impiantiEsistenti={currentYearData.impiantiEsistenti}
+            impiantiEsistenti={mapImpiantiEsistenti}
+            allImpiantiEsistenti={data.allImpiantiEsistenti}
             selectedItem={selectedItem}
-            onSelectItem={setSelectedItem}
+            onSelectItem={(item) => {
+              setSelectedExistingSite(null);
+              setSelectedItem(item);
+            }}
+            selectedExistingSite={selectedExistingSite}
+            onSelectExistingSite={(site) => {
+              setSelectedItem(null);
+              setSelectedExistingSite(site);
+            }}
             filters={filters}
             onFilterChange={setFilters}
             layers={layers}
@@ -237,6 +368,17 @@ export const AppShell: React.FC = () => {
             bufferGeo={currentYearData.bufferGeo}
             ambitiList={data.ambitiList}
             filteredKpis={filteredKpis}
+            addressPoint={addressPoint}
+            defaultRadiusMeters={searchRadiusMeters}
+            onSelectAddress={handleSelectAddress}
+            onChangeRadius={handleChangeRadius}
+            isPickingOnMap={isPickingOnMap}
+            onTogglePickOnMap={() => setIsPickingOnMap(p => !p)}
+            onMapPickPoint={handleMapPickPoint}
+            includeExistingInProximity={includeExistingInProximity}
+            onToggleIncludeExisting={() => setIncludeExistingInProximity(v => !v)}
+            proximityMatches={proximityData?.matches || []}
+            proximitySummary={proximityData?.summary || null}
           />
         )}
 

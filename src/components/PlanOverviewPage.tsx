@@ -1,8 +1,20 @@
 import React from 'react';
-import { SRBItem, ImpiantoEsistenteItem, AmbitoItem, LayerVisibility, KPIStats, ProgramYear } from '../types';
+import {
+  SRBItem,
+  ImpiantoEsistenteItem,
+  AmbitoItem,
+  LayerVisibility,
+  KPIStats,
+  ProgramYear,
+  AddressSearchPoint,
+  ProximityMatch,
+} from '../types';
 import { MapView } from './MapView';
 import { KpiCards } from './KpiCards';
 import { LegendPanel } from './LegendPanel';
+import { AddressSearchBar } from './AddressSearchBar';
+import { ProximityReportPanel } from './ProximityReportPanel';
+import { ProximitySummary } from '../utils/proximity';
 import { APP_CONFIG } from '../config';
 
 interface PlanOverviewPageProps {
@@ -10,8 +22,11 @@ interface PlanOverviewPageProps {
   items: SRBItem[];
   filteredItems: SRBItem[];
   impiantiEsistenti: ImpiantoEsistenteItem[];
+  allImpiantiEsistenti: ImpiantoEsistenteItem[];
   selectedItem: SRBItem | null;
   onSelectItem: (item: SRBItem | null) => void;
+  selectedExistingSite: ImpiantoEsistenteItem | null;
+  onSelectExistingSite: (site: ImpiantoEsistenteItem | null) => void;
   layers: LayerVisibility;
   onToggleLayer: (key: keyof LayerVisibility) => void;
   ambitiGeo: GeoJSON.FeatureCollection | null;
@@ -22,6 +37,17 @@ interface PlanOverviewPageProps {
   activeAmbito: string;
   onSelectAmbito: (amb: string) => void;
   onNavigateToAnalysis: () => void;
+  addressPoint: AddressSearchPoint | null;
+  defaultRadiusMeters: number;
+  onSelectAddress: (point: AddressSearchPoint | null) => void;
+  onChangeRadius: (radiusMeters: number) => void;
+  isPickingOnMap: boolean;
+  onTogglePickOnMap: () => void;
+  onMapPickPoint: (coords: [number, number]) => void;
+  includeExistingInProximity: boolean;
+  onToggleIncludeExisting: () => void;
+  proximityMatches: ProximityMatch[];
+  proximitySummary: ProximitySummary | null;
 }
 
 export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
@@ -29,8 +55,11 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
   items,
   filteredItems,
   impiantiEsistenti,
+  allImpiantiEsistenti,
   selectedItem,
   onSelectItem,
+  selectedExistingSite,
+  onSelectExistingSite,
   layers,
   onToggleLayer,
   ambitiGeo,
@@ -40,7 +69,18 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
   kpis,
   activeAmbito,
   onSelectAmbito,
-  onNavigateToAnalysis
+  onNavigateToAnalysis,
+  addressPoint,
+  defaultRadiusMeters,
+  onSelectAddress,
+  onChangeRadius,
+  isPickingOnMap,
+  onTogglePickOnMap,
+  onMapPickPoint,
+  includeExistingInProximity,
+  onToggleIncludeExisting,
+  proximityMatches,
+  proximitySummary
 }) => {
   const progInfo = APP_CONFIG.programs[selectedYear];
 
@@ -54,12 +94,18 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
           impiantiEsistenti={impiantiEsistenti}
           selectedItem={selectedItem}
           onSelectItem={onSelectItem}
+          selectedExistingSite={selectedExistingSite}
+          onSelectExistingSite={onSelectExistingSite}
           layers={layers}
           onToggleLayer={onToggleLayer}
           ambitiGeo={ambitiGeo}
           confineGeo={confineGeo}
           bufferGeo={bufferGeo}
           activeAmbito={activeAmbito}
+          addressPoint={addressPoint}
+          isPickingOnMap={isPickingOnMap}
+          onMapPickPoint={onMapPickPoint}
+          forceShowExistingSites={Boolean(addressPoint && includeExistingInProximity)}
           stats={kpis}
           selectedYear={selectedYear}
           className="w-full h-full"
@@ -131,6 +177,33 @@ export const PlanOverviewPage: React.FC<PlanOverviewPageProps> = ({
             </div>
           )}
         </div>
+
+        {/* Ricerca per Via / Indirizzo & Raggio (default 500 m) */}
+        <AddressSearchBar
+          addressPoint={addressPoint}
+          defaultRadiusMeters={defaultRadiusMeters}
+          onSelectAddress={onSelectAddress}
+          onChangeRadius={onChangeRadius}
+          isPickingOnMap={isPickingOnMap}
+          onTogglePickOnMap={onTogglePickOnMap}
+          items={items}
+          impiantiEsistenti={allImpiantiEsistenti}
+        />
+
+        {/* Scheda Censimento Impianti nel Raggio */}
+        {addressPoint && proximitySummary && (
+          <ProximityReportPanel
+            addressPoint={addressPoint}
+            matches={proximityMatches}
+            summary={proximitySummary}
+            selectedYear={selectedYear}
+            includeExisting={includeExistingInProximity}
+            onToggleIncludeExisting={onToggleIncludeExisting}
+            onSelectProposal={onSelectItem}
+            onSelectExistingSite={onSelectExistingSite}
+            onClearAddress={() => onSelectAddress(null)}
+          />
+        )}
 
         {/* KPI Sintetici Control Room */}
         <KpiCards stats={kpis} selectedYear={selectedYear} />

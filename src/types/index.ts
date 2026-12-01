@@ -84,3 +84,39 @@ export interface KPIStats {
   coSitingCount: number;
   delocalizzazioneCount: number;
 }
+
+export type CardinalDirection = 'N' | 'NE' | 'E' | 'SE' | 'S' | 'SO' | 'O' | 'NO';
+
+export interface AddressSuggestion {
+  id: string;
+  label: string;
+  shortLabel: string;
+  subLabel?: string;
+  coordinates: [number, number]; // [lng, lat]
+  source: 'nominatim' | 'photon' | 'dataset' | 'map_click';
+}
+
+export interface AddressSearchPoint extends AddressSuggestion {
+  radiusMeters: number;
+}
+
+export interface ProximityMatch {
+  id: string;
+  id_pubblico: string;
+  kind: 'proposta' | 'esistente';
+  distanceMeters: number;
+  bearingDegrees: number;
+  cardinal: CardinalDirection;
+  cardinalLabel: string;
+  quadrant: 'N' | 'E' | 'S' | 'O';
+  intersectsOnly: boolean;
+  localita: string;
+  ambito: string;
+  categoriaLabel: string;
+  statoLabel: string;
+  tecnologia?: string;
+  annoLabel: string;
+  coordinates: [number, number]; // [lng, lat]
+  item?: SRBItem;
+  existingSite?: ImpiantoEsistenteItem;
+}

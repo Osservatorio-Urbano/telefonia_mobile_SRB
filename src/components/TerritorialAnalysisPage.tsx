@@ -1,17 +1,33 @@
 import React, { useState } from 'react';
-import { SRBItem, ImpiantoEsistenteItem, AmbitoItem, FilterState, LayerVisibility, KPIStats, ProgramYear } from '../types';
+import {
+  SRBItem,
+  ImpiantoEsistenteItem,
+  AmbitoItem,
+  FilterState,
+  LayerVisibility,
+  KPIStats,
+  ProgramYear,
+  AddressSearchPoint,
+  ProximityMatch,
+} from '../types';
 import { APP_CONFIG } from '../config';
 import { MapView } from './MapView';
 import { FiltersPanel } from './FiltersPanel';
 import { ProposalTable } from './ProposalTable';
+import { AddressSearchBar } from './AddressSearchBar';
+import { ProximityReportPanel } from './ProximityReportPanel';
+import { ProximitySummary } from '../utils/proximity';
 
 interface TerritorialAnalysisPageProps {
   selectedYear: ProgramYear;
   items: SRBItem[];
   filteredItems: SRBItem[];
   impiantiEsistenti: ImpiantoEsistenteItem[];
+  allImpiantiEsistenti: ImpiantoEsistenteItem[];
   selectedItem: SRBItem | null;
   onSelectItem: (item: SRBItem | null) => void;
+  selectedExistingSite: ImpiantoEsistenteItem | null;
+  onSelectExistingSite: (site: ImpiantoEsistenteItem | null) => void;
   filters: FilterState;
   onFilterChange: (filters: FilterState) => void;
   layers: LayerVisibility;
@@ -21,6 +37,17 @@ interface TerritorialAnalysisPageProps {
   bufferGeo: GeoJSON.FeatureCollection | null;
   ambitiList: AmbitoItem[];
   filteredKpis: KPIStats;
+  addressPoint: AddressSearchPoint | null;
+  defaultRadiusMeters: number;
+  onSelectAddress: (point: AddressSearchPoint | null) => void;
+  onChangeRadius: (radiusMeters: number) => void;
+  isPickingOnMap: boolean;
+  onTogglePickOnMap: () => void;
+  onMapPickPoint: (coords: [number, number]) => void;
+  includeExistingInProximity: boolean;
+  onToggleIncludeExisting: () => void;
+  proximityMatches: ProximityMatch[];
+  proximitySummary: ProximitySummary | null;
 }
 
 type ViewLayout = 'split' | 'map' | 'table';
@@ -30,8 +57,11 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
   items,
   filteredItems,
   impiantiEsistenti,
+  allImpiantiEsistenti,
   selectedItem,
   onSelectItem,
+  selectedExistingSite,
+  onSelectExistingSite,
   filters,
   onFilterChange,
   layers,
@@ -40,7 +70,18 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
   confineGeo,
   bufferGeo,
   ambitiList,
-  filteredKpis
+  filteredKpis,
+  addressPoint,
+  defaultRadiusMeters,
+  onSelectAddress,
+  onChangeRadius,
+  isPickingOnMap,
+  onTogglePickOnMap,
+  onMapPickPoint,
+  includeExistingInProximity,
+  onToggleIncludeExisting,
+  proximityMatches,
+  proximitySummary
 }) => {
   const [layout, setLayout] = useState<ViewLayout>('split');
 
@@ -172,6 +213,8 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                 impiantiEsistenti={impiantiEsistenti}
                 selectedItem={selectedItem}
                 onSelectItem={onSelectItem}
+                selectedExistingSite={selectedExistingSite}
+                onSelectExistingSite={onSelectExistingSite}
                 layers={layers}
                 onToggleLayer={onToggleLayer}
                 ambitiGeo={ambitiGeo}
@@ -179,6 +222,10 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                 bufferGeo={bufferGeo}
                 activeAmbito={filters.ambito}
                 onSelectAmbito={(amb) => onFilterChange({ ...filters, ambito: amb })}
+                addressPoint={addressPoint}
+                isPickingOnMap={isPickingOnMap}
+                onMapPickPoint={onMapPickPoint}
+                forceShowExistingSites={Boolean(addressPoint && includeExistingInProximity)}
                 showQuickAmbitoBar={false}
                 stats={filteredKpis}
                 selectedYear={selectedYear}
@@ -186,8 +233,35 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
               />
             </div>
 
-            {/* Right: Filters & Synchronized Table (42% width) */}
-            <div className="w-full lg:w-[42%] h-[52%] lg:h-full flex flex-col gap-2.5 min-h-0">
+            {/* Right: Address Search, Filters & Synchronized Table (42% width) */}
+            <div className="w-full lg:w-[42%] h-[52%] lg:h-full flex flex-col gap-2.5 min-h-0 overflow-y-auto custom-scrollbar pr-0.5">
+              <AddressSearchBar
+                addressPoint={addressPoint}
+                defaultRadiusMeters={defaultRadiusMeters}
+                onSelectAddress={onSelectAddress}
+                onChangeRadius={onChangeRadius}
+                isPickingOnMap={isPickingOnMap}
+                onTogglePickOnMap={onTogglePickOnMap}
+                items={items}
+                impiantiEsistenti={allImpiantiEsistenti}
+                compact={true}
+              />
+
+              {addressPoint && proximitySummary && (
+                <ProximityReportPanel
+                  addressPoint={addressPoint}
+                  matches={proximityMatches}
+                  summary={proximitySummary}
+                  selectedYear={selectedYear}
+                  includeExisting={includeExistingInProximity}
+                  onToggleIncludeExisting={onToggleIncludeExisting}
+                  onSelectProposal={onSelectItem}
+                  onSelectExistingSite={onSelectExistingSite}
+                  onClearAddress={() => onSelectAddress(null)}
+                  compact={true}
+                />
+              )}
+
               <FiltersPanel
                 filters={filters}
                 onFilterChange={onFilterChange}
@@ -196,7 +270,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
                 compact={true}
               />
 
-              <div className="flex-1 min-h-0">
+              <div className="flex-1 min-h-[260px]">
                 <ProposalTable
                   items={filteredItems}
                   selectedItem={selectedItem}
@@ -218,6 +292,8 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
               impiantiEsistenti={impiantiEsistenti}
               selectedItem={selectedItem}
               onSelectItem={onSelectItem}
+              selectedExistingSite={selectedExistingSite}
+              onSelectExistingSite={onSelectExistingSite}
               layers={layers}
               onToggleLayer={onToggleLayer}
               ambitiGeo={ambitiGeo}
@@ -225,11 +301,45 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
               bufferGeo={bufferGeo}
               activeAmbito={filters.ambito}
               onSelectAmbito={(amb) => onFilterChange({ ...filters, ambito: amb })}
+              addressPoint={addressPoint}
+              isPickingOnMap={isPickingOnMap}
+              onMapPickPoint={onMapPickPoint}
+              forceShowExistingSites={Boolean(addressPoint && includeExistingInProximity)}
               showQuickAmbitoBar={true}
               stats={filteredKpis}
               selectedYear={selectedYear}
               className="w-full h-full"
             />
+
+            {/* Floating Address Search in Solo Mappa */}
+            <div className="absolute top-14 left-3 sm:left-4 z-20 w-80 max-w-[calc(100%-24px)] space-y-2">
+              <AddressSearchBar
+                addressPoint={addressPoint}
+                defaultRadiusMeters={defaultRadiusMeters}
+                onSelectAddress={onSelectAddress}
+                onChangeRadius={onChangeRadius}
+                isPickingOnMap={isPickingOnMap}
+                onTogglePickOnMap={onTogglePickOnMap}
+                items={items}
+                impiantiEsistenti={allImpiantiEsistenti}
+                compact={true}
+              />
+
+              {addressPoint && proximitySummary && (
+                <ProximityReportPanel
+                  addressPoint={addressPoint}
+                  matches={proximityMatches}
+                  summary={proximitySummary}
+                  selectedYear={selectedYear}
+                  includeExisting={includeExistingInProximity}
+                  onToggleIncludeExisting={onToggleIncludeExisting}
+                  onSelectProposal={onSelectItem}
+                  onSelectExistingSite={onSelectExistingSite}
+                  onClearAddress={() => onSelectAddress(null)}
+                  compact={true}
+                />
+              )}
+            </div>
 
             {selectedItem && (
               <div className="absolute bottom-16 right-4 max-w-sm p-3.5 rounded-2xl bg-white/95 backdrop-blur-md border border-ink/10 shadow-float z-20 animate-fadeIn">

@@ -1,6 +1,15 @@
 import React, { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
-import { SRBItem, ImpiantoEsistenteItem, LayerVisibility, BaseMapId, KPIStats, ProgramYear } from '../types';
+import * as turf from '@turf/turf';
+import {
+  SRBItem,
+  ImpiantoEsistenteItem,
+  LayerVisibility,
+  BaseMapId,
+  KPIStats,
+  ProgramYear,
+  AddressSearchPoint,
+} from '../types';
 import { APP_CONFIG } from '../config';
 import { renderProposalPopupHtml, renderExistingSitePopupHtml } from './ProposalPopupContent';
 import { LegendPanel } from './LegendPanel';
@@ -11,6 +20,8 @@ interface MapViewProps {
   impiantiEsistenti?: ImpiantoEsistenteItem[];
   selectedItem: SRBItem | null;
   onSelectItem: (item: SRBItem | null) => void;
+  selectedExistingSite?: ImpiantoEsistenteItem | null;
+  onSelectExistingSite?: (site: ImpiantoEsistenteItem | null) => void;
   layers: LayerVisibility;
   onToggleLayer?: (key: keyof LayerVisibility) => void;
   ambitiGeo: GeoJSON.FeatureCollection | null;
@@ -18,6 +29,10 @@ interface MapViewProps {
   bufferGeo: GeoJSON.FeatureCollection | null;
   activeAmbito: string;
   onSelectAmbito?: (ambito: string) => void;
+  addressPoint?: AddressSearchPoint | null;
+  isPickingOnMap?: boolean;
+  onMapPickPoint?: (coords: [number, number]) => void;
+  forceShowExistingSites?: boolean;
   className?: string;
   showQuickAmbitoBar?: boolean;
   stats?: KPIStats;
@@ -30,6 +45,8 @@ export const MapView: React.FC<MapViewProps> = ({
   impiantiEsistenti = [],
   selectedItem,
   onSelectItem,
+  selectedExistingSite = null,
+  onSelectExistingSite,
   layers,
   onToggleLayer,
   ambitiGeo,
@@ -37,6 +54,10 @@ export const MapView: React.FC<MapViewProps> = ({
   bufferGeo,
   activeAmbito,
   onSelectAmbito,
+  addressPoint = null,
+  isPickingOnMap = false,
+  onMapPickPoint,
+  forceShowExistingSites = false,
   className = '',
   showQuickAmbitoBar = false,
   stats,
@@ -50,11 +71,19 @@ export const MapView: React.FC<MapViewProps> = ({
   const confineLayerRef = useRef<L.GeoJSON | null>(null);
   const ambitiLayerRef = useRef<L.GeoJSON | null>(null);
   const bufferLayerRef = useRef<L.GeoJSON | null>(null);
+  const proximityLayerRef = useRef<L.LayerGroup | null>(null);
   const existingLayerRef = useRef<L.LayerGroup | null>(null);
   const markersLayerRef = useRef<L.LayerGroup | null>(null);
 
   // Map of markers by id_pubblico to open popup programmatically
   const markerObjectsRef = useRef<Map<string, L.Marker>>(new Map());
+  const existingMarkerObjectsRef = useRef<Map<string, L.Marker>>(new Map());
+
+  // Ref per callback pick-on-map sempre aggiornato
+  const isPickingRef = useRef<boolean>(isPickingOnMap);
+  const onMapPickRef = useRef<typeof onMapPickPoint>(onMapPickPoint);
+  isPickingRef.current = isPickingOnMap;
+  onMapPickRef.current = onMapPickPoint;
 
   const [currentBaseMap, setCurrentBaseMap] = useState<BaseMapId>(APP_CONFIG.defaultBaseMap);
   const [showBaseMapMenu, setShowBaseMapMenu] = useState(false);
@@ -86,9 +115,16 @@ export const MapView: React.FC<MapViewProps> = ({
       maxZoom: 19
     }).addTo(map);
 
+    proximityLayerRef.current = L.layerGroup().addTo(map);
     existingLayerRef.current = L.layerGroup().addTo(map);
     markersLayerRef.current = L.layerGroup().addTo(map);
     mapRef.current = map;
+
+    map.on('click', (e: L.LeafletMouseEvent) => {
+      if (isPickingRef.current && onMapPickRef.current) {
+        onMapPickRef.current([e.latlng.lng, e.latlng.lat]);
+      }
+    });
 
     // Assicura il ricalcolo immediato delle dimensioni Leaflet
     const timer = setTimeout(() => {
@@ -219,17 +255,20 @@ export const MapView: React.FC<MapViewProps> = ({
     }
   }, [bufferGeo, layers.buffer150m, filteredItems]);
 
-  // 5b. Update Existing / Authorized Sites Layer (2027 draft)
+  // 5b. Update Existing / Authorized Sites Layer (2027 draft & active proximity search)
   useEffect(() => {
     const map = mapRef.current;
     const group = existingLayerRef.current;
     if (!map || !group) return;
 
     group.clearLayers();
-    if (!layers.impiantiEsistenti || impiantiEsistenti.length === 0) return;
+    existingMarkerObjectsRef.current.clear();
+
+    const shouldRender = (layers.impiantiEsistenti || forceShowExistingSites) && impiantiEsistenti.length > 0;
+    if (!shouldRender) return;
 
     impiantiEsistenti.forEach(site => {
-      if (activeAmbito !== 'TUTTI') {
+      if (!forceShowExistingSites && activeAmbito !== 'TUTTI') {
         const amb = site.ambito;
         if (activeAmbito === 'CENTRO STORICO') {
           if (amb !== 'CENTRO STORICO' && amb !== 'CS') return;
@@ -258,6 +297,9 @@ export const MapView: React.FC<MapViewProps> = ({
       const formattedCode = APP_CONFIG.formatProposalCode(site.id_pubblico);
       const marker = L.marker([lat, lng], { icon, zIndexOffset: -200 })
         .bindPopup(renderExistingSitePopupHtml(site), { maxWidth: 310 })
+        .on('click', () => {
+          if (onSelectExistingSite) onSelectExistingSite(site);
+        })
         .bindTooltip(`
           <div style="font-family: 'Plus Jakarta Sans', sans-serif; padding: 2px 4px; font-size: 10.5px;">
             <div style="font-weight: 900; color: ${fill};">${formattedCode} · Impianto Esistente</div>
@@ -267,8 +309,130 @@ export const MapView: React.FC<MapViewProps> = ({
         `, { direction: 'top', offset: [0, -8], opacity: 0.95 });
 
       group.addLayer(marker);
+      existingMarkerObjectsRef.current.set(site.id_pubblico, marker);
     });
-  }, [impiantiEsistenti, layers.impiantiEsistenti, activeAmbito]);
+  }, [impiantiEsistenti, layers.impiantiEsistenti, forceShowExistingSites, activeAmbito]);
+
+  // 5c. Update Address Search & Proximity Radius Overlay (Turf.js circle + N/E/S/O compass + home pin)
+  useEffect(() => {
+    const map = mapRef.current;
+    const group = proximityLayerRef.current;
+    if (!map || !group) return;
+
+    group.clearLayers();
+    if (!addressPoint) return;
+
+    const [lng, lat] = addressPoint.coordinates;
+    const radiusKm = addressPoint.radiusMeters / 1000;
+
+    // Cerchio geografico esatto con Turf.js
+    const circleFeat = turf.circle([lng, lat], radiusKm, { steps: 96, units: 'kilometers' });
+    const circleLayer = L.geoJSON(circleFeat, {
+      style: {
+        color: '#4F46E5',
+        weight: 2.2,
+        opacity: 0.9,
+        dashArray: '7, 5',
+        fillColor: '#4F46E5',
+        fillOpacity: 0.08,
+      },
+      interactive: false,
+    });
+    group.addLayer(circleLayer);
+
+    // Assi cardinali N-S ed E-O con etichette direzionali
+    const ptNorth = turf.destination([lng, lat], radiusKm, 0, { units: 'kilometers' }).geometry.coordinates;
+    const ptEast = turf.destination([lng, lat], radiusKm, 90, { units: 'kilometers' }).geometry.coordinates;
+    const ptSouth = turf.destination([lng, lat], radiusKm, 180, { units: 'kilometers' }).geometry.coordinates;
+    const ptWest = turf.destination([lng, lat], radiusKm, -90, { units: 'kilometers' }).geometry.coordinates;
+
+    const axisStyle: L.PolylineOptions = {
+      color: '#4F46E5',
+      weight: 1.2,
+      opacity: 0.45,
+      dashArray: '3, 5',
+      interactive: false,
+    };
+
+    group.addLayer(
+      L.polyline(
+        [
+          [ptSouth[1], ptSouth[0]],
+          [ptNorth[1], ptNorth[0]],
+        ],
+        axisStyle
+      )
+    );
+    group.addLayer(
+      L.polyline(
+        [
+          [ptWest[1], ptWest[0]],
+          [ptEast[1], ptEast[0]],
+        ],
+        axisStyle
+      )
+    );
+
+    const compassMarkers: Array<[string, [number, number]]> = [
+      ['N', [ptNorth[1], ptNorth[0]]],
+      ['E', [ptEast[1], ptEast[0]]],
+      ['S', [ptSouth[1], ptSouth[0]]],
+      ['O', [ptWest[1], ptWest[0]]],
+    ];
+
+    compassMarkers.forEach(([dir, pos]) => {
+      const badgeIcon = L.divIcon({
+        className: 'srb-compass-badge',
+        html: `<div style="width: 20px; height: 20px; border-radius: 9999px; background: #4F46E5; color: #FFFFFF; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10px; font-weight: 900; display: flex; align-items: center; justify-content: center; border: 2px solid #FFFFFF; box-shadow: 0 2px 6px rgba(79,70,229,0.4);">${dir}</div>`,
+        iconSize: [20, 20],
+        iconAnchor: [10, 10],
+      });
+      group.addLayer(L.marker(pos, { icon: badgeIcon, interactive: false, zIndexOffset: 600 }));
+    });
+
+    // Pin distintivo dell'indirizzo / abitazione cercata
+    const homeIcon = L.divIcon({
+      className: 'srb-address-pin',
+      html: `
+        <div style="position: relative; width: 32px; height: 38px; display: flex; align-items: center; justify-content: center;">
+          <svg width="32" height="38" viewBox="0 0 32 38" style="filter: drop-shadow(0 3px 6px rgba(49,46,129,0.45));">
+            <path d="M16 2C8.8 2 3 7.8 3 15c0 9.5 13 21 13 21s13-11.5 13-21C29 7.8 23.2 2 16 2z" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2.5" />
+            <path d="M16 9.5l-6 5v5.5h4v-3.5h4V20h4v-5.5l-6-5z" fill="#FFFFFF" />
+          </svg>
+        </div>
+      `,
+      iconSize: [32, 38],
+      iconAnchor: [16, 36],
+    });
+
+    const addressMarker = L.marker([lat, lng], { icon: homeIcon, zIndexOffset: 1000 })
+      .bindPopup(
+        `
+        <div style="font-family: 'Plus Jakarta Sans', sans-serif; padding: 12px 14px; color: #132228;">
+          <div style="font-size: 9px; font-weight: 900; text-transform: uppercase; color: #4F46E5; letter-spacing: 0.05em;">Indirizzo di Riferimento</div>
+          <div style="font-size: 13px; font-weight: 800; margin-top: 2px;">${addressPoint.shortLabel}</div>
+          <div style="font-size: 10.5px; color: #5A7079; margin-top: 3px;">
+            Raggio di analisi: <strong style="color: #4F46E5;">${addressPoint.radiusMeters} m</strong> (N · E · S · O)
+          </div>
+          <div style="font-size: 9.5px; color: #5A7079; margin-top: 4px; border-top: 1px solid rgba(19,34,40,0.08); padding-top: 4px;">
+            WGS84: ${lat.toFixed(5)}° N, ${lng.toFixed(5)}° E
+          </div>
+        </div>
+      `,
+        { maxWidth: 280 }
+      )
+      .bindTooltip(
+        `<div style="font-family:'Plus Jakarta Sans',sans-serif; padding:2px 5px; font-size:10.5px;"><strong style="color:#4F46E5;">${addressPoint.shortLabel}</strong> · R = ${addressPoint.radiusMeters} m</div>`,
+        { direction: 'top', offset: [0, -34] }
+      );
+
+    group.addLayer(addressMarker);
+
+    const bounds = circleLayer.getBounds();
+    if (bounds.isValid()) {
+      map.fitBounds(bounds, { padding: [48, 48], maxZoom: 16 });
+    }
+  }, [addressPoint?.id, addressPoint?.radiusMeters, addressPoint?.coordinates?.[0], addressPoint?.coordinates?.[1]]);
 
   // 6. Update Markers (Search Areas & Point Sites)
   useEffect(() => {
@@ -389,6 +553,34 @@ export const MapView: React.FC<MapViewProps> = ({
     }
   }, [selectedItem]);
 
+  // 7b. Focus on Selected Existing Site
+  useEffect(() => {
+    if (!selectedExistingSite || !mapRef.current) return;
+    const [lng, lat] = selectedExistingSite.coordinates;
+    const map = mapRef.current;
+
+    map.flyTo([lat, lng], Math.max(map.getZoom(), 16), {
+      duration: 1.0
+    });
+
+    const marker = existingMarkerObjectsRef.current.get(selectedExistingSite.id_pubblico);
+    if (marker) {
+      setTimeout(() => {
+        marker.openPopup();
+      }, 450);
+    }
+  }, [selectedExistingSite]);
+
+  // 7c. Update crosshair cursor when picking a point on map
+  useEffect(() => {
+    const container = mapContainerRef.current;
+    if (!container) return;
+    container.style.cursor = isPickingOnMap ? 'crosshair' : '';
+    return () => {
+      container.style.cursor = '';
+    };
+  }, [isPickingOnMap]);
+
   // 8. Focus when Ambito filter changes
   useEffect(() => {
     if (!mapRef.current || !ambitiGeo || activeAmbito === 'TUTTI') return;
@@ -408,6 +600,16 @@ export const MapView: React.FC<MapViewProps> = ({
     <div className={`relative w-full h-full overflow-hidden ${className}`}>
       {/* Map Canvas */}
       <div ref={mapContainerRef} className="absolute inset-0 z-0" />
+
+      {/* Pick-on-map floating hint */}
+      {isPickingOnMap && (
+        <div className="absolute bottom-14 left-1/2 -translate-x-1/2 z-30 pointer-events-none">
+          <div className="px-3.5 py-1.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold shadow-float flex items-center gap-2 border border-white/25 whitespace-nowrap">
+            <i className="ph-bold ph-crosshair text-sm animate-pulse"></i>
+            <span>Clicca sulla mappa per posizionare l’abitazione / indirizzo</span>
+          </div>
+        </div>
+      )}
 
       {/* Quick Ambito Bar floating on top */}
       {showQuickAmbitoBar && onSelectAmbito && (
