@@ -82,6 +82,37 @@ export const ProximityReportPanel: React.FC<ProximityReportPanelProps> = ({
         </div>
       </div>
 
+      {/* Azioni Rapide in evidenza: Stampa Planimetria/PDF ed Export CSV */}
+      <div className="px-3 py-2 bg-indigo-50/70 border-b border-indigo-200/70 grid grid-cols-2 gap-1.5">
+        <button
+          type="button"
+          onClick={() =>
+            openPrintableProximityReport(
+              addressPoint,
+              matches,
+              summary,
+              selectedYear,
+              includeExisting
+            )
+          }
+          className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-extrabold transition-all shadow-xs"
+          title="Apri scheda stampabile / PDF con planimetria del raggio ed elenco completo"
+        >
+          <i className="ph-bold ph-printer text-sm"></i>
+          <span>Stampa / PDF</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => exportProximityCsv(addressPoint, matches, selectedYear)}
+          className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white hover:bg-surface-hover text-ink text-[11px] font-extrabold border border-ink/12 transition-all shadow-xs"
+          title="Scarica l'elenco degli impianti nel raggio in formato CSV"
+        >
+          <i className="ph-bold ph-file-csv text-teal text-sm"></i>
+          <span>Esporta CSV</span>
+        </button>
+      </div>
+
       {/* KPI & Quadranti */}
       <div className="p-3 space-y-2.5 border-b border-ink/8 bg-surface-subtle/60">
         <div className="grid grid-cols-4 gap-1.5 text-center">
@@ -255,38 +286,8 @@ export const ProximityReportPanel: React.FC<ProximityReportPanelProps> = ({
         )}
       </div>
 
-      {/* Azioni Export & Stampa Planimetria */}
-      <div className="p-2.5 bg-surface-subtle border-t border-ink/8 space-y-2">
-        <div className="grid grid-cols-2 gap-1.5">
-          <button
-            type="button"
-            onClick={() =>
-              openPrintableProximityReport(
-                addressPoint,
-                matches,
-                summary,
-                selectedYear,
-                includeExisting
-              )
-            }
-            className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-extrabold transition-all shadow-xs"
-            title="Apri scheda stampabile / PDF con planimetria del raggio ed elenco completo"
-          >
-            <i className="ph-bold ph-printer text-sm"></i>
-            <span>Stampa / PDF</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => exportProximityCsv(addressPoint, matches, selectedYear)}
-            className="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white hover:bg-surface-hover text-ink text-[11px] font-extrabold border border-ink/12 transition-all shadow-xs"
-            title="Scarica l'elenco degli impianti nel raggio in formato CSV"
-          >
-            <i className="ph-bold ph-file-csv text-teal text-sm"></i>
-            <span>Esporta CSV</span>
-          </button>
-        </div>
-
+      {/* Nota trasparenza */}
+      <div className="px-3 py-2 bg-surface-subtle border-t border-ink/8">
         <p className="text-[9.5px] text-ink-muted leading-snug">
           <strong>Nota trasparenza:</strong> i nomi dei gestori sono omessi sul WebGIS pubblico per riservatezza commerciale (Del. C.C. 131/2023). Il layer esistenti integra i primi 2 piani gestori 2027 acquisiti.
         </p>

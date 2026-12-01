@@ -312,7 +312,7 @@ export const TerritorialAnalysisPage: React.FC<TerritorialAnalysisPageProps> = (
             />
 
             {/* Floating Address Search in Solo Mappa */}
-            <div className="absolute top-14 left-3 sm:left-4 z-20 w-80 max-w-[calc(100%-24px)] space-y-2">
+            <div className="absolute top-14 left-3 sm:left-4 z-20 w-80 max-w-[calc(100%-24px)] max-h-[calc(100%-72px)] overflow-y-auto custom-scrollbar space-y-2 pr-0.5">
               <AddressSearchBar
                 addressPoint={addressPoint}
                 defaultRadiusMeters={defaultRadiusMeters}
